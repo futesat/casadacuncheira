@@ -1,4 +1,4 @@
-name: Deploy to GitHub Pages
+name: Production Deployment & Automated Quality Gate
 
 on:
   push:
@@ -13,39 +13,140 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build:
+  lint-and-typecheck:
+    name: Lint & Typecheck
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout repository
         uses: actions/checkout@v4
-      - name: Setup Node
+
+      - name: Setup Node.js 20
         uses: actions/setup-node@v4
         with:
           node-version: "20"
           cache: 'npm'
+
       - name: Install dependencies
         run: npm ci
-      - name: Build
+
+      - name: Typecheck TypeScript
+        run: npm run typecheck
+
+  i18n-parity:
+    name: i18n Dictionary Parity
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Verify 7-Language Parity
+        run: npm run test:i18n
+
+  build:
+    name: Immutable Production Build
+    runs-on: ubuntu-latest
+    needs: [lint-and-typecheck, i18n-parity]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build and prerender static pages
         run: npm run build
-      - name: Create 404.html for SPA routing
+
+      - name: Create 404.html for SPA routing fallback
         run: cp dist/index.html dist/404.html
-      - name: Upload artifact
+
+      - name: Upload immutable production artifact
         uses: actions/upload-artifact@v4
         with:
-          name: build-assets
+          name: production-dist
           path: ./dist
+          if-no-files-found: error
+          retention-days: 7
 
-  deploy:
+  test-e2e:
+    name: Playwright E2E Multi-Browser Quality Suite
     runs-on: ubuntu-latest
     needs: build
     steps:
-      - name: Download artifact
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright browsers with OS dependencies
+        run: npx playwright install --with-deps
+
+      - name: Download immutable production artifact
         uses: actions/download-artifact@v4
         with:
-          name: build-assets
+          name: production-dist
           path: dist
 
-      - name: Manual Deploy to External Repo
+      - name: Run Playwright E2E tests against downloaded artifact
+        run: npx playwright test
+
+      - name: Upload Playwright test report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: playwright-report/
+          retention-days: 14
+
+  production-quality-gate:
+    name: Production Quality Gate
+    runs-on: ubuntu-latest
+    needs: [lint-and-typecheck, i18n-parity, build, test-e2e]
+    steps:
+      - name: Verify All Quality Gates Passed
+        run: |
+          echo "============================================="
+          echo " ✅ ALL MANDATORY QUALITY GATES PASSED"
+          echo "    - Typecheck & Lint: OK"
+          echo "    - i18n 7-Language Parity: OK"
+          echo "    - Immutable Build & Prerender: OK"
+          echo "    - Playwright Multi-Browser E2E: OK"
+          echo " 🚀 UNLOCKING PRODUCTION DEPLOYMENT"
+          echo "============================================="
+
+  deploy:
+    name: Deploy to Production GitHub Pages
+    runs-on: ubuntu-latest
+    needs: production-quality-gate
+    steps:
+      - name: Download verified production artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: production-dist
+          path: dist
+
+      - name: Deploy to External Repository (casadacuncheira.github.io)
         run: |
           cd dist
           echo "www.casadacuncheira.com" > CNAME
@@ -55,5 +156,5 @@ jobs:
           git config user.name "futesat"
           git config user.email "futesat@users.noreply.github.com"
           git add .
-          git commit -m "Deploy to production"
+          git commit -m "Deploy verified production build from quality gate"
           git push -f https://x-access-token:${{ secrets.DEPLOY_TOKEN }}@github.com/casadacuncheira/casadacuncheira.github.io.git main
