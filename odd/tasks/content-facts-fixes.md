@@ -255,4 +255,21 @@ non-trivial files: LanguageContext.tsx + prerender.mjs), long-session backstop.
 
 ## Next step
 
-T1.
+Slice complete (T1-T6, 6 commits over `eef814f`). RDD off-path: independent verifier running; on return -> gate + close. Final delivery (PR/merge) is the user's decision under ordinary repository policy.
+
+## RDD / review outcome (parent, 2026-12-09)
+
+- Assess slice (base `eef814f`, committed-only): `gentle-ai.review-assessment/v1` -> risk **high**, reason `unassessable` - runtime not eligible for immutable receipt review (opencode v2.4.6, stable 2.x, without the managed V2 plugin relay declaration); review_due **true** (high_risk).
+- Preflight STATUS (contract v2, next-transition): refusal `gentle-ai.review-integration.failure/v2` -> code `immutable_review_transport_unsupported`, next_action `stop`.
+- Routing: START/STATUS refused -> **RDD off path** -> tier high/unassessable -> writer self-verification + parent spot check (`npm run typecheck` -> EXIT:0) + **independent verifier** (fresh worker).
+- Per-task outcome: T1-T6 share the same runtime-level refusal (deterministic, diff-independent). Outcome: **unavailable** -> off-path verification.
+- Exit note: `gentle-ai review mode disable --scope clone --cwd <repo>` would silence RDD for this clone (user's decision; never toggled automatically).
+
+## Independent verification (parent, 2026-12-09)
+
+Independent verifier (fresh worker, RDD off-path tier high/unassessable): **overall pass-with-notes**, status success.
+- Per-task: T1-T6 all PASS (string-level inspection; every correction landed in all languages where the claim exists; all hunks map 1:1 to task regions; zero strays).
+- Checks re-run independently: typecheck exit 0; test:i18n exit 0 (302 keys, 100% parity across 7 languages); build exit 0 (14 routes prerendered).
+- Diff hygiene: 3 allowed files only (LanguageContext.tsx, prerender.mjs, this doc); nothing staged; `.atl/*` unstaged pre-existing; 6 conventional commits, no Co-Authored-By.
+- Deviations: all 7 writer-claimed deviations confirmed against the code.
+- Cosmetic notes (accepted): (a) fr/de/it T2 guide items keep the official designation "Monumento Histórico-Artístico" untranslated (proper name, defensible); (b) this doc carried the post-T6 evidence + RDD additions unstaged until the closing docs commit.
