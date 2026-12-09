@@ -37,8 +37,8 @@ const routes = [
       <p>El municipio de Carnota y su comarca concentran algunos de los parajes naturales y monumentos etnográficos más espectaculares de Galicia:</p>
       <ol>
         <li><strong><a href="/nature/praia-carnota">Playa de Carnota y Boca do Río:</a></strong> Más de 7 km de arena blanca virgen con lagunas y piscinas naturales que se forman durante la bajamar.</li>
-        <li><strong>Hórreo de Carnota:</strong> Monumento Nacional del siglo XVIII con 34.7 metros de longitud sustentado sobre 22 pares de pies.</li>
-        <li><strong><a href="/nature/lira-carnota">Hórreo y Parroquia de Lira:</a></strong> Su hórreo monumental de casi 37 metros y el pueblo marinero tradicional.</li>
+        <li><strong>Hórreo de Carnota:</strong> Monumento Histórico-Artístico de 34 metros, levantado en 1768, sustentado sobre 22 pares de pies.</li>
+        <li><strong><a href="/nature/lira-carnota">Hórreo y Parroquia de Lira:</a></strong> Su hórreo monumental de 36,53 metros — el segundo más largo del mundo — y el pueblo marinero tradicional.</li>
         <li><strong><a href="/nature/lira-carnota">Puerto de Portocubelo y Calas de Lira:</a></strong> El puerto pesquero artesanal y las calas naturales de Lira (Praia de Cons y Praia do Cancelo).</li>
         <li><strong><a href="/nature/monte-pindo">Monte Pindo y cumbre de A Moa (627 m):</a></strong> El mítico Olimpo Celta de granito rosado con vistas de 360 grados sobre el Atlántico.</li>
         <li><strong><a href="/nature/fervenza-do-ezaro">Fervenza do Ézaro:</a></strong> La única cascada de la Península Ibérica que se precipita directamente al mar.</li>
@@ -66,7 +66,7 @@ const routes = [
       <h3>Calas de Lira: Praia de Cons y Praia do Cancelo</h3>
       <p>Las calas de Lira combinan la pequeña cala recogida de Praia do Cancelo, junto al puerto de Portocubelo, con la belleza agreste y atlántica de Praia de Cons entre formaciones de granito («cons»).</p>
       <h3>El Hórreo Monumental de Lira</h3>
-      <p>Con casi 37 metros de largo y 22 pares de pies de piedra, rivaliza históricamente en tamaño y belleza con el hórreo de Carnota.</p>
+      <p>Con 36,53 metros de largo y 22 pares de pies de piedra, es el segundo hórreo más largo del mundo, solo superado por el de Araño (Rianxo).</p>
       <p><a href="/">Casa da Cuncheira: Tu casa en Lira</a> | <a href="/booking">Reservar online</a></p>
     `,
     image: 'https://www.casadacuncheira.com/images/house/moa_beach.webp'

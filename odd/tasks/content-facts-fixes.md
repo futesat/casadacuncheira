@@ -237,7 +237,7 @@ non-trivial files: LanguageContext.tsx + prerender.mjs), long-session backstop.
 ## Progress
 
 - [x] T1 — Monte Pindo routes + O Guerreiro (7 languages route figures rewritten as ranges + track advisory; O Guerreiro labeled as legend — es-only claim; typecheck ✅ / test:i18n ✅ 302 keys parity)
-- [ ] T2 — Hórreos Carnota/Lira (+ prerender.mjs)
+- [x] T2 — Hórreos Carnota/Lira (+ prerender.mjs) (Lira 36,53 m/segundo más largo en las 7 longDesc; Carnota 34 m/1768/Gregorio Quintela en es/fr/de/it/pt; gl guide es lista sin cifras; prerender líneas 40/41/69 corregidas; typecheck ✅ / test:i18n ✅)
 - [ ] T3 — Monte Louro baliza
 - [ ] T4 — Villages: A Garita + As Furnas
 - [ ] T5 — Ézaro attribution + ramp

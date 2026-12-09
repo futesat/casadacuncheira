@@ -1146,7 +1146,7 @@ Las Calas de Lira: Praia de Cons y Praia do Cancelo
 • Praia do Cancelo: Pequeña cala natural y recogida entre rocas, con aguas cristalinas y un ambiente virgen de gran serenidad.
 
 El Hórreo de Lira
-Junto a la iglesia parroquial de Santa María se encuentra el monumental Hórreo de Lira, construido entre 1779 y 1814. Con sus casi 37 metros de longitud y 22 pares de pies de piedra, rivaliza históricamente en tamaño y belleza con el famoso hórreo de Carnota.
+Junto a la iglesia parroquial de Santa María se encuentra el monumental Hórreo de Lira, construido entre 1779 y 1814. Con sus 36,53 metros de longitud y 22 pares de pies de piedra, es el segundo hórreo más largo del mundo, solo superado por el de Araño (Rianxo), y una de las mayores joyas del hórreo gallego junto al de Carnota.
 
 Alojarse en Lira: Base estratégica y tranquilidad
 Lira ofrece la calma de una aldea costera genuina sin masificaciones, con tabernas donde el pescado entra directamente del barco y una ubicación privilegiada para explorar toda la comarca. Casa da Cuncheira se sitúa en esta parroquia, permitiendo disfrutar de la vida marinera y el mar a diario.`,
@@ -1160,7 +1160,7 @@ As Calas de Lira
 • Praia do Cancelo: Pequena cala natural e recollida entre rochas, con augas cristalinas e ambiente virxe de gran serenidade.
 
 O Hórreo de Lira
-Monumental hórreo de case 37 metros de lonxitude e 22 pares de pés sobre rocha viva.`,
+Monumental hórreo construído entre 1779 e 1814, con 36,53 metros de lonxitude e 22 pares de pés de pedra: o segundo hórreo máis longo do mundo, superado só polo de Araño (Rianxo).`,
     en: `Lira is one of the most authentic and best-preserved fishing parishes in Costa da Morte. Located in southern Carnota, it combines traditional stone architecture, sheltered coves, and the active harbor of Portocubelo.
 
 Portocubelo Harbor & Os Miñarzos Marine Reserve
@@ -1171,7 +1171,7 @@ The Coves of Lira
 • Praia do Cancelo: Small, sheltered natural cove set among coastal rocks, with crystal-clear waters and an unspoiled peaceful atmosphere.
 
 The Monumental Granary of Lira
-Nearly 37 meters long on 22 pairs of stone pillars, standing proudly alongside Santa María church.`,
+36.53 meters long on 22 pairs of stone pillars, standing proudly alongside Santa María church — the second-longest hórreo in the world, surpassed only by the one in Araño (Rianxo).`,
     fr: `Lira est l'un des villages marins les plus authentiques de la Costa da Morte, alliant architecture en pierre traditionnelle, criques protégées et le port de Portocubelo.
 
 Port de Portocubelo et Réserve Marine Os Miñarzos
@@ -1182,7 +1182,7 @@ Les criques de Lira
 • Praia do Cancelo : Petite crique naturelle et abritée entre les rochers, aux eaux cristallines et à l'atmosphère sauvage et sereine.
 
 Le Hórreo monumental de Lira
-Près de 37 mètres de long sur 22 paires de piliers en pierre face à l'église Santa María.`,
+36,53 mètres de long sur 22 paires de piliers en pierre face à l'église Santa María : le deuxième hórreo le plus long du monde, dépassé seulement par celui d'Araño (Rianxo).`,
     de: `Lira ist eines der authentischsten Fischerdörfer der Costa da Morte mit traditioneller Steinarchitektur, geschützten Buchten und dem malerischen Hafen Portocubelo.
 
 Hafen Portocubelo und Meeresschutzgebiet Os Miñarzos
@@ -1193,7 +1193,7 @@ Die Buchten von Lira
 • Praia do Cancelo: Kleine, geschützte Naturbucht zwischen Felsen mit kristallklarem Wasser und unberührter Ruhe.
 
 Der monumentale Hórreo von Lira
-Fast 37 Meter lang auf 22 Pfeilerpaaren aus Stein neben der Pfarrkirche Santa María.`,
+36,53 Meter lang auf 22 Pfeilerpaaren aus Stein neben der Pfarrkirche Santa María — das zweitlängste Hórreo der Welt, übertroffen nur von dem in Araño (Rianxo).`,
     it: `Lira è uno dei borghi marinari più autentici della Costa da Morte, con architettura tradizionale in pietra, calette riparate e il porto di Portocubelo.
 
 Porto di Portocubelo e Riserva Marina Os Miñarzos
@@ -1204,7 +1204,7 @@ Le Calette di Lira
 • Praia do Cancelo: Piccola caletta naturale e riparata tra gli scogli, con acque cristalline e un'atmosfera incontaminata e tranquilla.
 
 Il monumentale Hórreo di Lira
-Quasi 37 metri di lunghezza su 22 coppie di pilastri in pietra accanto alla chiesa di Santa María.`,
+36,53 metri di lunghezza su 22 coppie di pilastri in pietra accanto alla chiesa di Santa María — il secondo hórreo più lungo del mondo, superato solo da quello di Araño (Rianxo).`,
     pt: `Lira é uma das freguesias marinheiras mais autênticas da Costa da Morte, combinando arquitetura tradicional, enseadas abrigadas e o porto de Portocubelo.
 
 Porto de Portocubelo e Reserva Marinha Os Miñarzos
@@ -1215,7 +1215,7 @@ As Enseadas de Lira
 • Praia do Cancelo: Pequena enseada natural e abrigada entre rochas, com águas cristalinas e ambiente virgem de grande tranquilidade.
 
 O Hórreo monumental de Lira
-Quase 37 metros de comprimento sobre 22 pares de pés de pedra junto à igreja de Santa María.`
+36,53 metros de comprimento sobre 22 pares de pés de pedra junto à igreja de Santa María — o segundo hórreo mais longo do mundo, superado apenas pelo de Araño (Rianxo).`
   },
   'nature.lira.h1': { es: 'Puerto de Portocubelo', gl: 'Porto de Portocubelo', en: 'Portocubelo Harbor', fr: 'Port de Portocubelo', de: 'Hafen Portocubelo', it: 'Porto di Portocubelo', pt: 'Porto de Portocubelo' },
   'nature.lira.h2': { es: 'Reserva Os Miñarzos', gl: 'Reserva Os Miñarzos', en: 'Os Miñarzos Reserve', fr: 'Réserve Os Miñarzos', de: 'Os Miñarzos Schutzgebiet', it: 'Riserva Os Miñarzos', pt: 'Reserva Os Miñarzos' },
@@ -1228,8 +1228,8 @@ Quase 37 metros de comprimento sobre 22 pares de pés de pedra junto à igreja d
 
 Los 8 lugares imprescindibles en Carnota y alrededores
 1. Playa de Carnota y Boca do Río: Más de 7 km de arena blanca virgen y las idílicas piscinas naturales que se forman durante la bajamar.
-2. Hórreo de Carnota: Monumento Nacional de 34.7 metros levantado en el siglo XVIII junto a la iglesia de Santa Comba y su palomar.
-3. Hórreo de Lira: El gemelo monumental de Carnota, con casi 37 metros de largo sustentado sobre 22 pares de pies de piedra.
+2. Hórreo de Carnota: Monumento Histórico-Artístico de 34 metros, levantado en 1768 por Gregorio Quintela junto a la iglesia de Santa Comba y su palomar.
+3. Hórreo de Lira: El gemelo monumental de Carnota, con 36,53 metros de largo sustentado sobre 22 pares de pies de piedra — el segundo hórreo más largo del mundo.
 4. Lira y el Puerto de Portocubelo: Pueblo marinero tradicional con la Reserva Marina Os Miñarzos, calas tranquilas como Praia de Cons y gastronomía de lonja.
 5. Monte Pindo y cumbre de A Moa (627 m): El mítico Olimpo Celta, mole de granito rosado con rutas de senderismo y vistas panorámicas de 360°.
 6. Fervenza do Ézaro: La única cascada de la Península Ibérica que desemboca directamente en el mar, a unos 20 minutos en Dumbría.
@@ -1254,8 +1254,8 @@ Os 8 imprescindibles
 
 Top 8 Highlights
 1. Carnota Beach & Boca do Río natural tidal pools
-2. Historic Carnota Granary (34.7 m)
-3. Monumental Lira Granary (almost 37 m)
+2. Historic Carnota Granary (34 m, built 1768)
+3. Monumental Lira Granary (36.53 m, second-longest in the world)
 4. Lira fishing village & Portocubelo harbor
 5. Mount Pindo and the peak of A Moa (627 m)
 6. Ézaro Waterfall into the sea
@@ -1265,8 +1265,8 @@ Top 8 Highlights
 
 Les 8 incontournables à Carnota et ses environs
 1. Plage de Carnota & Boca do Río : Plus de 7 km de sable blanc et piscines naturelles à marée basse.
-2. Hórreo de Carnota : Grenier monumental en pierre du XVIIIe siècle (34,7 m).
-3. Hórreo de Lira : Près de 37 mètres de long sur 22 paires de piliers.
+2. Hórreo de Carnota : Monumento Histórico-Artístico de 34 mètres, levantado en 1768 junto a la iglesia de Santa Comba.
+3. Hórreo de Lira : 36,53 mètres de long sur 22 paires de piliers — le deuxième hórreo le plus long du monde.
 4. Lira et le port de Portocubelo : Village de pêcheurs authentique, réserve marine et calanques calmes.
 5. Mont Pindo et sommet d'A Moa (627 m) : Panorama grandiose à 360° sur l'Atlantique.
 6. Cascade d'Ézaro : L'unique cascade de la péninsule Ibérique qui plonge dans l'océan.
@@ -1276,8 +1276,8 @@ Les 8 incontournables à Carnota et ses environs
 
 Die 8 Top-Highlights in Carnota & Umgebung
 1. Strand von Carnota & Boca do Río: Über 7 km unberührter Sand und Naturpools bei Ebbe.
-2. Hórreo von Carnota: Nationaldenkmal aus dem 18. Jahrhundert (34,7 m lang).
-3. Hórreo von Lira: Fast 37 Meter lang auf 22 Pfeilerpaaren aus Stein.
+2. Hórreo von Carnota: Monumento Histórico-Artístico von 34 Metern, erbaut 1768 an der Kirche Santa Comba.
+3. Hórreo von Lira: 36,53 Meter lang auf 22 Pfeilerpaaren aus Stein — das zweitlängste Hórreo der Welt.
 4. Lira & Hafen Portocubelo: Authentisches Fischerdorf mit Meeresschutzgebiet und ruhigen Buchten.
 5. Monte Pindo & Gipfel A Moa (627 m): Der keltische Olymp mit 360°-Panoramablick.
 6. Ézaro-Wasserfall: Einziger Wasserfall der Iberischen Halbinsel, der direkt ins Meer stürzt.
@@ -1287,8 +1287,8 @@ Die 8 Top-Highlights in Carnota & Umgebung
 
 Gli 8 luoghi imperdibili a Carnota e dintorni
 1. Spiaggia di Carnota e Boca do Río: Oltre 7 km di sabbia bianca e piscine naturali con la bassa marea.
-2. Hórreo di Carnota: Monumento nazionale del XVIII secolo (34,7 m).
-3. Hórreo di Lira: Quasi 37 metri su 22 coppie di pilastri in granito.
+2. Hórreo di Carnota: Monumento Histórico-Artístico di 34 metri, costruito nel 1768 accanto alla chiesa di Santa Comba.
+3. Hórreo di Lira: 36,53 metri su 22 coppie di pilastri in granito — il secondo hórreo più lungo del mondo.
 4. Lira e porto di Portocubelo: Borgo marinaro autentico, riserva marina e calette riparate.
 5. Monte Pindo e cima di A Moa (627 m): L'Olimpo celtico con vista a 360° sull'Atlantico.
 6. Cascata dell'Ézaro: L'unica cascata nella penisola iberica che si getta direttamente nel mare.
@@ -1298,8 +1298,8 @@ Gli 8 luoghi imperdibili a Carnota e dintorni
 
 Os 8 locais imperdíveis em Carnota e arredores
 1. Praia de Carnota e Boca do Río: Mais de 7 km de areia virgem e piscinas naturais na maré baixa.
-2. Hórreo de Carnota: Monumento nacional do século XVIII (34,7 m).
-3. Hórreo de Lira: Quase 37 metros de comprimento sobre 22 pares de pés.
+2. Hórreo de Carnota: Monumento Histórico-Artístico de 34 metros, construído em 1768 junto à igreja de Santa Comba.
+3. Hórreo de Lira: 36,53 metros de comprimento sobre 22 pares de pés — o segundo hórreo mais longo do mundo.
 4. Lira e porto de Portocubelo: Vila piscatória autêntica, reserva marinha e enseadas tranquilas.
 5. Monte Pindo e cume da Moa (627 m): O Olimpo Celta com vista de 360° sobre o Atlântico.
 6. Cascata do Ézaro: Única cascata da Península Ibérica que desagua diretamente no mar.
