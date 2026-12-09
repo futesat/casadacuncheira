@@ -1233,7 +1233,7 @@ Los 8 lugares imprescindibles en Carnota y alrededores
 4. Lira y el Puerto de Portocubelo: Pueblo marinero tradicional con la Reserva Marina Os Miñarzos, calas tranquilas como Praia de Cons y gastronomía de lonja.
 5. Monte Pindo y cumbre de A Moa (627 m): El mítico Olimpo Celta, mole de granito rosado con rutas de senderismo y vistas panorámicas de 360°.
 6. Fervenza do Ézaro: La única cascada de la Península Ibérica que desemboca directamente en el mar, a unos 20 minutos en Dumbría.
-7. Monte Louro y Playa de Area Maior: Espacio protegido en la bocana de la Ría de Muros con laguna litoral y faro panorámico.
+7. Monte Louro y Playa de Area Maior: Espacio protegido en la bocana de la Ría de Muros con laguna litoral y baliza panorámica.
 8. Casco histórico de Muros: Villa marinera medieval con calles porticadas de piedra y tabernas tradicionales.
 
 Cómo organizar tu visita
@@ -1319,7 +1319,7 @@ Playa de Area Maior y Laguna de As Xarfas
 A los pies del monte se extiende la salvaje Playa de Area Maior, un arenal abierto de arena blanca y dunas móviles. Justo tras la barrera dunar se encuentra la Laguna de As Xarfas (Lagoa de Louro), un ecosistema dunar-lacustre protegido donde nidifican y descansan numerosas aves acuáticas y migratorias.
 
 Paseos y puntos de interés
-• Faro de Monte Louro: Una carretera estrecha conduce hasta el faro que vigila la entrada de la ría, con vistas sobre la ensenada de San Francisco y las islas de la ría.
+• Baliza de Monte Louro: Una carretera estrecha conduce hasta la baliza de Monte Louro, en Punta Queixal (1862, automatizada en 1949), que vigila la entrada de la ría, con vistas sobre la ensenada de San Francisco y las islas.
 • Paseo dunar: Senderos y pasarelas de madera permiten bordear la laguna y la playa disfrutando de la flora litoral protegida.
 • Precaución en el baño: Al ser una playa abierta al océano, el oleaje suele ser intenso; se recomienda bañarse con precaución.
 
@@ -1330,14 +1330,14 @@ Monte Louro se encuentra a apenas 10 minutos en coche de la villa histórica de 
 Puntos de interese
 • Lagoa de As Xarfas: Lagoa costeira de gran valor ecolóxico e refuxio de aves migratorias.
 • Praia de Area Maior: Areal virxe de area branca aberto ao océano.
-• Faro de Monte Louro: Vistas excepcionais sobre a entrada da ría.`,
+• Baliza de Monte Louro: Vistas excepcionais sobre a entrada da ría.`,
     en: `Standing at the mouth of the Muros & Noia Estuary, Mount Louro (241 m) is an iconic granite pyramid marking the geographical boundary between the Rías Baixas and the Costa da Morte, guarding the wild sands of Area Maior Beach and the protected As Xarfas coastal lagoon.
 
 Area Maior Beach & As Xarfas Lagoon
 At the base of the peak lies Area Maior, an open expanse of fine white sand and mobile dunes. Tucked just behind the dunes is the protected lagoon of As Xarfas (Lagoa de Louro), a vital coastal-lacustrine haven for resident and migratory waterbirds.
 
 Key Highlights & Tips
-• Mount Louro Lighthouse: A narrow road winds to the scenic lighthouse watching over the estuary entrance and San Francisco bay.
+• Mount Louro Beacon: A narrow road winds to the navigation beacon watching over the estuary entrance and San Francisco bay.
 • Dune Boardwalk: Wooden pathways offer peaceful walks around the lagoon while safeguarding the delicate native flora.
 • Swimming Caution: Open to oceanic swells, waves can be strong; swim with attention to sea conditions.
 
@@ -1349,7 +1349,7 @@ Plage d'Area Maior et Lagune d'As Xarfas
 Au pied du mont s'étend la plage d'Area Maior, vaste étendue de sable blanc et de dunes mobiles. Juste derrière les dunes se niche la lagune d'As Xarfas, un écosystème dunaire protégé abritant de nombreux oiseaux migrateurs.
 
 Visites et conseils
-• Phare de Monte Louro : Route panoramique menant au phare dominant l'entrée de la baie.
+• Balise de Monte Louro : Route panoramique menant à la balise dominant l'entrée de la baie.
 • Passerelle dunaire : Sentiers et caillebotis en bois pour longer la lagune en préservant la flore protégée.
 • Prudence pour la baignade : Plage ouverte sur l'océan, attention aux rouleaux et courants.
 
@@ -1361,7 +1361,7 @@ Strand Area Maior und Lagune As Xarfas
 Am Fuße des Berges erstreckt sich der weitläufige weiße Sandstrand Area Maior mit seinen Wanderdünen. Direkt dahinter liegt die Lagoa de Louro (As Xarfas), ein bedeutendes Vogelschutzgebiet für Zugvögel.
 
 Sehenswürdigkeiten und Tipps
-• Leuchtturm Monte Louro: Spektakulärer Ausblick über die Ría und die Bucht von San Francisco.
+• Peilstelle Monte Louro: Spektakulärer Ausblick über die Ría und die Bucht von San Francisco.
 • Dünenwanderweg: Holzstege schützen die empfindliche Dünenflora bei Spaziergängen an der Lagune.
 • Badesicherheit: Als offener Atlantikstrand herrschen oft kräftige Wellen; vorsichtig baden.
 
@@ -1373,7 +1373,7 @@ Spiaggia di Area Maior e Laguna di As Xarfas
 Ai piedi del monte si stende l'ampia spiaggia di Area Maior con le sue dune mobili. Subito dietro si trova la laguna di As Xarfas, preziosa oasi per l'avifauna migratoria.
 
 Punti di interesse
-• Faro di Monte Louro: Vista panoramica sulla baia di San Francisco e sull'ingresso dell'estuario.
+• Baliza di Monte Louro: Vista panoramica sulla baia di San Francisco e sull'ingresso dell'estuario.
 • Passerelle dunari: Percorsi in legno per passeggiare attorno alla laguna proteggendo la vegetazione costiera.
 • Prudenza nel bagno: Trattandosi di una spiaggia aperta sull'Atlantico, le onde possono essere sostenute.
 
@@ -1385,7 +1385,7 @@ Praia de Area Maior e Lagoa de As Xarfas
 Aos pés do monte estende-se o extenso areal branco de Area Maior. Por trás do cordão dunar situa-se a Lagoa de As Xarfas, refúgio de aves aquáticas e migratórias.
 
 Pontos de interesse
-• Farol de Monte Louro: Miradouro panorâmico sobre a enseada de San Francisco e a entrada da ria.
+• Baliza de Monte Louro: Miradouro panorâmico sobre a enseada de San Francisco e a entrada da ria.
 • Passadiços nas dunas: Percursos de madeira que permitem contornar a lagoa preservando a flora litoral.
 • Cuidado nos banhos: Praia aberta ao oceano com ondulação por vezes forte.
 
@@ -1394,7 +1394,7 @@ A apenas 10 minutos de carro do centro histórico de Muros, famoso pelas suas ru
   },
   'nature.louro.h1': { es: 'Laguna de As Xarfas', gl: 'Lagoa de As Xarfas', en: 'As Xarfas Lagoon', fr: 'Lagune d\'As Xarfas', de: 'As Xarfas Lagune', it: 'Laguna di As Xarfas', pt: 'Lagoa de As Xarfas' },
   'nature.louro.h2': { es: 'Playa de Area Maior', gl: 'Praia de Area Maior', en: 'Area Maior Beach', fr: 'Plage d\'Area Maior', de: 'Strand Area Maior', it: 'Spiaggia di Area Maior', pt: 'Praia de Area Maior' },
-  'nature.louro.h3': { es: 'Faro y Ría de Muros', gl: 'Faro e Ría de Muros', en: 'Lighthouse & Estuary', fr: 'Phare et Estuaire', de: 'Leuchtturm & Mündung', it: 'Faro ed Estuario', pt: 'Farol e Ria de Muros' },
+  'nature.louro.h3': { es: 'Baliza y Ría de Muros', gl: 'Baliza e Ría de Muros', en: 'Beacon & Estuary', fr: 'Balise et Estuaire', de: 'Peilstelle & Mündung', it: 'Baliza ed Estuario', pt: 'Baliza e Ria de Muros' },
 
   'location.ezaro.title': { es: 'Fervenza do Ézaro y Mirador', gl: 'Fervenza do Ézaro e Miradoiro', en: 'Ézaro Waterfall & Viewpoint', fr: 'Cascade d\'Ézaro et Belvédère', de: 'Ézaro-Wasserfall & Aussichtspunkt', it: 'Cascata dell\'Ézaro e Belvedere', pt: 'Cascata do Ézaro e Miradouro' },
   'location.ezaro.desc': { es: 'Única cascada de la Península Ibérica que desemboca en el océano Atlántico y su mirador panorámico', gl: 'Única fervenza da Península Ibérica que desemboca no océano Atlántico e o seu miradoiro panorámico', en: 'The only waterfall in the Iberian Peninsula cascading directly into the Atlantic Ocean, plus its panoramic viewpoint', fr: 'Seule cascade de la péninsule Ibérique se jetant directement dans l\'océan Atlantique et son belvédère', de: 'Der einzige Wasserfall der Iberischen Halbinsel, der direkt ins Meer stürzt, und sein Aussichtspunkt', it: 'L\'unica cascata della penisola iberica che si getta nell\'oceano Atlantico e il suo punto panoramico', pt: 'A única cascata da Península Ibérica que desagua no oceano Atlântico e o seu miradouro' },
