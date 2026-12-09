@@ -1,0 +1,253 @@
+# ODD Tasks — content-facts fixes (fact-check corrections)
+
+Feature: `content-facts-fixes` · Project: casadacuncheira · Repo: content-facts
+Branch: `futesat/content-facts` (already a feature branch — do NOT branch again)
+
+## Objective
+
+Apply the fact-check corrections to the Casa da Cuncheira site content so no place
+description carries false or unverified information.
+
+## Problem
+
+A full fact-check of the site's place descriptions (Praia de Carnota, Monte Pindo, Lira,
+Ézaro, Fisterra, Monte Louro, fishing villages, restaurants) against internet sources
+found **4 hard corrections** and **3 softening needs**, plus **2 optional enhancements**.
+Evidence lives in engram topics `factcheck/content-facts-places`,
+`factcheck/content-facts-changes`, `factcheck/content-facts-verify` (project
+casadacuncheira).
+
+## Why
+
+Users reading the site must not be given false or unverified facts: route figures that
+contradict documented sources, a navigation beacon called a lighthouse, hórreo lengths
+in tension with sources, a peak attributed to the wrong municipality, an unverified
+"natural pools" claim, and unattributed superlatives.
+
+## Scope
+
+- `src/app/contexts/LanguageContext.tsx` (2348 lines; content blocks in 7 languages:
+  es, gl, en, fr, de, it, pt). All claims were located by grep in this file.
+- `scripts/prerender.mjs` (583 lines; hardcoded ES prerender/SEO content — hórreo lines
+  ~40, ~41, ~69 and a Valdebois line ~103 that needs NO change).
+- Text-only edits. No component/CSS changes. No new i18n keys. Preserve string quoting
+  (backtick template literals vs single-quoted strings with `\'` escapes).
+- Line numbers in this document are anchors from a pre-edit snapshot: **locate claims by
+  string content, not line number** (lines shift after edits).
+
+## Constraints
+
+- Update **every language block** where a claim appears (all 7 languages present in the
+  file; not every claim exists in every language — update where it exists).
+- Neutral professional register per language (the site's copy voice). No Rioplatense
+  voseo in site copy. No AI attribution anywhere.
+- Do not touch unrelated strings; do not reformat; do not "improve" neighbors.
+- Conventional Commits, **one work-unit commit per task (T1–T6)**, no Co-Authored-By.
+
+## Authorized scope
+
+Text content corrections only, per the task list below (evidence-backed; research is
+already done — no new research required). Cited sources are in engram and summarized
+per task.
+
+## Acceptance criteria
+
+- All 6 tasks applied in every language where the claim appears.
+- `scripts/prerender.mjs` hórreo lines corrected (Carnota 34 m/1768/MHA; Lira 36,53 m).
+- `npm run typecheck` passes; `npm run test:i18n` passes; `npm run build` passes.
+- 6 work-unit commits on `futesat/content-facts`, conventional messages.
+- `git diff` review shows only the claim strings changed (no stray diffs).
+
+## Checks (## Verification)
+
+- typecheck: `npm run typecheck`
+- i18n parity: `npm run test:i18n`
+- build + prerender: `npm run build`
+- e2e smoke (optional): `npm run test:e2e:smoke` — skip and record honestly if
+  Playwright browsers are not installed.
+- If `node_modules` is missing, run `npm ci` first and record it.
+
+## Tasks
+
+### T1 — Monte Pindo: route figures + O Guerreiro as legend  [pindo]
+
+**Route figures** (hard correction — the only orphan hard data). Current site copy:
+O Fieiro "unos 4,5 km (ida y vuelta) / 300 m de desnivel / 2–2,5 h"; O Pindo
+"más de 600 m de desnivel / 9,5 km totales / 4–4,5 h". Locate via grep `4,5 km`,
+`9,5 km`, `desnivel` inside the pindo blocks (all languages).
+
+Replace with ranges + track advisory:
+- O Fieiro: "entre 3,5 y 4,5 km según el track, unos 300 m de desnivel y 2–2,5 horas.
+  Conviene consultar el track actualizado (Wikiloc o la Xunta de Galicia)."
+- O Pindo: "circular larga: entre 9,5 y 16 km según la variante, entre 600 y 950 m de
+  desnivel y 3,5–4,5 horas. Nivel media-alto; es imprescindible llevar agua."
+  (Keep the existing "sin fuentes de agua / exposición al sol" safety note if present.)
+
+Evidence: El Correo Gallego 30/07/2013 (Fieiro→A Moa = 3,5 km / hora y media);
+Mundo Deportivo 26/07/2026 (trail O Pindo = 14–16 km circular / 850–950 m / 3–4,5 h);
+La Voz 16/10/2025 (route O Fieiro→A Moa exists, no figures).
+
+**O Guerreiro** (softening → label as legend). Current es (line ~1011):
+`…Sus formaciones rocosas esculpidas por el viento y el salitre —como la mítica figura de "O Guerreiro"— han inspirado leyendas milenarias y rituales ancestrales.`
+Replace `la mítica figura de "O Guerreiro"` with a legend-labeled phrasing, e.g. es:
+`—como la figura de "O Guerreiro" que, según la leyenda local, es un guerrero de granito
+que vigila la costa—`. Translate equivalently in the other languages.
+
+Evidence: no source reproduces "O Guerreiro" as a documented figure (srsearch gl:
+tumuli / 13th Warrior / Mad Max hits only) → present as local legend, same register as
+the "Olimpo Celta".
+
+### T2 — Hórreos: Carnota 34 m (1768, MHA) + Lira 36,53 m (2nd longest)  [lira, carnota_guide, prerender]
+
+**Hórreo de Lira** (line ~1149 es):
+`Junto a la iglesia parroquial de Santa María se encuentra el monumental Hórreo de Lira, construido entre 1779 y 1814. Con sus casi 37 metros de longitud y 22 pares de pies de piedra, rivaliza históricamente en tamaño y belleza con el famoso hórreo de Carnota.`
+→ es: `…construido entre 1779 y 1814. Con sus 36,53 metros de longitud y 22 pares de
+pies de piedra, es el segundo hórreo más largo del mundo, solo superado por el de Araño
+(Rianxo), y una de las mayores joyas del hórreo gallego junto al de Carnota.`
+(Keep "junto a la iglesia parroquial de Santa María" and the 1779–1814 dates — verified.)
+
+**carnota_guide item 3** (line ~1232 es):
+`3. Hórreo de Lira: El gemelo monumental de Carnota, con casi 37 metros de largo sustentado sobre 22 pares de pies de piedra.`
+→ `…con 36,53 metros de largo sustentado sobre 22 pares de pies de piedra — el segundo
+hórreo más largo del mundo.`
+
+**Hórreo de Carnota** (carnota_guide item 2; es just above ~1232; fr/de/it/gl variants
+at ~1268/1279/1290/1301 read `Monumento Nacional/Nationaldenkmal/Monumento nazionale/
+Monumento nacional … (34,7 m)`):
+→ es: `2. Hórreo de Carnota: Monumento Histórico-Artístico de 34 metros, levantado en
+1768 por Gregorio Quintela junto a la iglesia de Santa Comba y su palomar.`
+(34,7 → 34 m; Monumento Nacional → Monumento Histórico-Artístico; siglo XVIII → 1768.)
+
+**scripts/prerender.mjs**:
+- Line ~40: `<li><strong>Hórreo de Carnota:</strong> Monumento Nacional del siglo XVIII con 34.7 metros de longitud sustentado sobre 22 pares de pies.</li>`
+  → `Monumento Histórico-Artístico de 34 metros, levantado en 1768, sustentado sobre 22 pares de pies.`
+- Line ~41: `Su hórreo monumental de casi 37 metros y el pueblo marinero tradicional.`
+  → `Su hórreo monumental de 36,53 metros — el segundo más largo del mundo — y el pueblo marinero tradicional.`
+- Line ~69: `Con casi 37 metros de largo y 22 pares de pies de piedra, rivaliza históricamente en tamaño y belleza con el hórreo de Carnota.`
+  → `Con 36,53 metros de largo y 22 pares de pies de piedra, es el segundo hórreo más largo del mundo, solo superado por el de Araño (Rianxo).`
+
+Evidence: La Razón 29/08/2025 (Carnota 34 m, construido 1768 por Gregorio Quintela,
+ampliado 1783 +11 pies, 22 pares, 1,90 m ancho); es-wiki Hórreo (Araño/Rianjo 37,05 m =
+el más largo de Galicia; hórreo de Carnota = Monumento Histórico-Artístico, "rectoral de
+Santa Comba"); El Correo Gallego 25/08/2026 (Lira 36,53 m, segundo más largo del mundo
+tras Araño); gl-wiki HORREO-LIRA (1779–1814, 22 pares, estilo fisterrán/noia).
+
+### T3 — Monte Louro: "Faro" → "Baliza"  [louro]
+
+Line ~1322 es: `• Faro de Monte Louro: Una carretera estrecha conduce hasta el faro que
+vigila la entrada de la ría, con vistas sobre la ensenada de San Francisco y las islas de
+la ría.`
+→ es: `• Baliza de Monte Louro: Una carretera estrecha conduce hasta la baliza de Monte
+Louro, en Punta Queixal (1862, automatizada en 1949), que vigila la entrada de la ría,
+con vistas sobre la ensenada de San Francisco y las islas.`
+Line ~1333 gl: `• Faro de Monte Louro: Vistas excepcionais sobre a entrada da ría.`
+→ `• Baliza de Monte Louro: Vistas excepcionais sobre a entrada da ría.`
+HIGHLIGHTS field `Faro y Ría de Muros` → `Baliza y Ría de Muros` (wherever highlights
+exist). Grep every `faro`/`farol`/`phare`/`leuchtturm`/`faro` inside the louro block and
+convert the Monte Louro one to "baliza" terminology in each language (gl: baliza; en:
+navigation beacon/beacon; fr: balise; de: FeUER/Peilstelle → use "Peilstelle"/"Balise";
+it: balizza→"baliza"/"segnale"; pt: baliza). Keep it natural per language.
+
+Evidence: es-wiki dedicated article "Baliza del Monte Louro" (cabo de Punta Queixal,
+gestionada por la autoridad portuaria de Villagarcía de Arosa, puesta en marcha
+15/07/1862, torre hexagonal de granito + casa del guardián, automatizada 1949);
+es-wiki Monte Louro ("En la ladera sur del monte se encuentra la baliza del Monte Louro").
+Note: OSM tags it "lighthouse" (source of the confusion), but the dedicated source says
+baliza.
+
+### T4 — Villages: A Garita attribution + As Furnas softening  [villages]
+
+**A Garita** (line ~1672 es): `• Porto do Son: Pueblo marinero enmarcado entre calas
+secretas, con el emblemático mirador de A Garita vigilando el horizonte oceánico.`
+Problem: Nominatim places peak A Garita in **Ribeira** (Barbanza, 42.5424,-8.9968), NOT
+Porto do Son, and "mirador de A Garita" is unconfirmed (El Correo Gallego "Miradores
+famosos de O Barbanza" 03/09/2025 has 0 Garita hits).
+Rule: if the same list already has its own Monte Tahúme bullet (Tahúme IS a verified
+peak in Porto do Son), do NOT duplicate it — replace the Garita clause with a neutral
+phrase (es: `con el horizonte oceánico y la Sierra de O Barbanza de telón de fondo`) or
+re-attribute A Garita as `la cumbre de A Garita, en la Sierra de O Barbanza`; otherwise
+the verified Monte Tahúme may take the slot. Apply the same decision in all 7 languages
+(es ~1672, gl ~1684, en ~1700, fr ~1714, de ~1728, it ~1742, pt ~1756).
+
+**As Furnas** (line ~1678 es): `Más al norte, las piscinas naturales de As Furnas
+esculpidas por el oleaje en la roca viva completan una costa de belleza sobrecogedora.`
+Problem: "playa de As Furnas" confirmed (La Voz 19/08/2024) but "piscinas naturales"
+unconfirmed.
+→ es: `Más al norte, la playa y las calas de As Furnas, esculpidas por el oleaje,
+completan una costa de belleza sobrecogedora.` (drop "piscinas naturales … roca viva").
+All 7 languages (~1678/1692/1706/1720/1734/1748/1762).
+
+**Pedra da Rá** (lines ~1676/1690/1704/1718/1732/1746/1760): VERIFIED ✓ — do NOT
+change (El Correo Gallego 03/09/2025 confirms the mirador and the Ons/Cíes/Sálvora/Os
+Fornos view).
+
+Evidence: Nominatim (A Garita peak, Ribeira); CG "Miradores famosos de O Barbanza"
+(03/09/2025); La Voz 19/08/2024 (rescate en la playa de As Furnas, Corrubedo).
+
+### T5 — Ézaro: attribute "única cascada" + soften 28% ramp  [ezaro, carnota_guide]
+
+**"Única cascada"** (ezaro SUMMARY/LONGDESC ~line 1400s, carnota_guide item 6, possibly
+sunset): the claim is the standard official one → **attribute it once in the ezaro
+LONGDESC** (first occurrence): es `…la única cascada de la Península Ibérica donde un
+río (el Xallas) se precipita directamente al océano Atlántico, según la Xunta de Galicia
+y el Concello de Dumbría.` Leave the short SUMMARY/guide occurrences as-is (teasers).
+The 40 m drop stays ✓ (gl-wiki FERVENZA-EZARO: "salta una caída de 40 m").
+
+**Miradoiro ramp** (line ~1413 es): `• Miradoiro do Ézaro: Situado en lo alto de la
+montaña (acceso por carretera de 1.8 km con rampas del 28% famosas en la Vuelta a
+España). Desde arriba…`
+→ es: `• Miradoiro do Ézaro: Situado en lo alto de la montaña, al final de una
+carretera de 1,8 km con rampas que superan el 20% en algunos tramos. Desde arriba…`
+(drop "famosas en la Vuelta a España" — unconfirmed; keep the rest of the sentence).
+All 7 languages (~1413/1421/1429/1437/1442/1447/1452).
+
+Evidence: gl-wiki FERVENZA-EZARO (40 m; último tramo 155 m desnivel); Miradoiro do
+Ézaro exists on DP-2308 (CG 10/10/2026, ampliación); 28%/Vuelta unconfirmed; "única
+cascada" = official Xunta/Dumbría claim → attribute.
+
+### T6 (optional enhancements) — Landua address + Os Miñarzos wording  [desc, lira]
+
+**Landua** (line ~1982 es; also gl ~1983, fr ~1985, pt ~1988 — check en/de/it):
+`Referencia indiscutible de la alta cocina en la zona, galardonado con 1 Sol Repsol y
+recomendado en la Guía Michelin. Menú degustación de autor, íntimo y de temporada al pie
+del Monte Pindo.`
+→ append the address: `…al pie del Monte Pindo, en O Fieiro (Mazaricos).` (equivalent in
+each language).
+
+**Os Miñarzos** (line ~1142 es):
+`Lira fue pionera en Galicia al impulsar la creación de la Reserva Marina de Interés
+Pesquero "Os Miñarzos", un modelo ejemplar de protección marina y pesca responsable.`
+→ es: `Lira fue pionera al impulsar la creación de la Reserva Marina de Interés
+Pesquero "Os Miñarzos", la primera de estas características de la costa atlántica
+peninsular y un modelo ejemplar de cogestión entre la comunidad pesquera y la
+conservación.` (all languages where it appears).
+
+Evidence: El Español 18/03/2025 ("Landua (Mazaricos)… 1 Sol Repsol y reconocido por la
+Guía Michelin… O Fieiro s/n, 15258"); Adiante Galicia 05/03/2022 (Sol Repsol 2022);
+Diario de Santiago 25/07/2026 (conselleira Marta Villaverde: "Os Miñarzos fue la primera
+reserva marina de interés pesquero de la costa atlántica peninsular… modelo pionero de
+cogestión").
+
+## Route declaration
+
+Route: **delegated direct** (one bounded writer). Triggers fired: preparation (reading
+the 2348-line LanguageContext.tsx across 7 languages to prepare writes), writer (2
+non-trivial files: LanguageContext.tsx + prerender.mjs), long-session backstop.
+
+## Progress
+
+- [x] T1 — Monte Pindo routes + O Guerreiro (7 languages route figures rewritten as ranges + track advisory; O Guerreiro labeled as legend — es-only claim; typecheck ✅ / test:i18n ✅ 302 keys parity)
+- [ ] T2 — Hórreos Carnota/Lira (+ prerender.mjs)
+- [ ] T3 — Monte Louro baliza
+- [ ] T4 — Villages: A Garita + As Furnas
+- [ ] T5 — Ézaro attribution + ramp
+- [ ] T6 — Landua address + Miñarzos wording
+- [ ] Final: typecheck + test:i18n + build green; diff review
+
+## Verification evidence
+
+(filled by the writer report and the parent's RDD assessments)
+
+## Next step
+
+T1.

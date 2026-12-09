@@ -1008,14 +1008,14 @@ Conselhos práticos
   'location.pindo.title': { es: 'Monte Pindo y Cumbre de A Moa', gl: 'Monte Pindo e Cumio da Moa', en: 'Mount Pindo & A Moa Peak', fr: 'Mont Pindo et Sommet d\'A Moa', de: 'Monte Pindo & Gipfel A Moa', it: 'Monte Pindo e Cima di A Moa', pt: 'Monte Pindo e Cume da Moa' },
   'location.pindo.desc': { es: 'El mítico Olimpo Celta de granito rosado (627 m) con vistas panorámicas de 360° sobre la Costa da Morte', gl: 'O mítico Olimpo Celta de granito rosado (627 m) con vistas panorámicas de 360° sobre a Costa da Morte', en: 'The legendary Celtic Olympus of pink granite (627 m) with 360° panoramic views over Costa da Morte', fr: 'Le mythique Olympe celtique en granit rose (627 m) avec vues panoramiques à 360°', de: 'Der legendäre keltische Olymp aus rosa Granit (627 m) mit 360°-Panoramablick', it: 'Il mitico Olimpo Celtico di granito rosa (627 m) con vista panoramica a 360°', pt: 'O mítico Olimpo Celta de granito rosado (627 m) com vistas panorâmicas de 360°' },
   'location.pindo.longDesc': {
-    es: `Conocido desde la antigüedad como el "Olimpo Celta" de Galicia, el Monte Pindo es un colosal macizo de granito rosado que se eleva abruptamente hasta los 627 metros sobre las aguas del océano Atlántico. Sus formaciones rocosas esculpidas por el viento y el salitre —como la mítica figura de "O Guerreiro"— han inspirado leyendas milenarias y rituales ancestrales.
+    es: `Conocido desde la antigüedad como el "Olimpo Celta" de Galicia, el Monte Pindo es un colosal macizo de granito rosado que se eleva abruptamente hasta los 627 metros sobre las aguas del océano Atlántico. Sus formaciones rocosas esculpidas por el viento y el salitre —como la figura de "O Guerreiro" que, según la leyenda local, es un guerrero de granito que vigila la costa— han inspirado leyendas milenarias y rituales ancestrales.
 
 Ruta de subida a la cumbre de A Moa (627 m)
 El ascenso a la cumbre de A Moa ofrece una de las panorámicas más sobrecogedoras de toda la península ibérica: una vista de 360 grados que abarca toda la Playa de Carnota a vista de pájaro, el Cabo Fisterra, las islas Lobeiras y la ría de Corcubión.
 
 Datos de la ruta y puntos de inicio
-• Inicio desde O Fieiro (Vertiente interior): Es la ruta más directa. Recorrido de unos 4.5 km (ida y vuelta) con unos 300 metros de desnivel positivo. Tiempo aproximado: 2 a 2.5 horas.
-• Inicio desde O Pindo (Vertiente costera / Puerto): Ruta más exigente y empinada, con más de 600 metros de desnivel continuo y unos 9.5 km totales. Tiempo aproximado: 4 a 4.5 horas.
+• Inicio desde O Fieiro (Vertiente interior): Es la ruta más directa. Recorrido de entre 3,5 y 4,5 km según el track, unos 300 metros de desnivel y 2–2,5 horas. Conviene consultar el track actualizado (Wikiloc o la Xunta de Galicia).
+• Inicio desde O Pindo (Vertiente costera / Puerto): Circular larga de entre 9,5 y 16 km según la variante, entre 600 y 950 metros de desnivel y 3,5–4,5 horas. Nivel media-alto; es imprescindible llevar agua.
 • Nivel de dificultad: Exigencia física media-alta. Terreno pedregoso de montaña con pendientes sobre losas de granito donde se requiere buen apoyo.
 
 Consejos de seguridad imprescindibles
@@ -1031,8 +1031,8 @@ Ruta de subida ao cumio da Moa (627 m)
 O ascenso á Moa ofrece unha panorámica de 360 graos que abrangue toda a Praia de Carnota, o Cabo Fisterra e a ría de Corcubión.
 
 Datos da ruta e puntos de inicio
-• Inicio dende O Fieiro: Ruta máis directa de 4.5 km con 300 m de desnivel (2-2.5 h).
-• Inicio dende O Pindo: Ruta máis esixente dende a costa con 600 m de desnivel (4-4.5 h).
+• Inicio dende O Fieiro: Ruta máis directa, de entre 3,5 e 4,5 km segundo o track, uns 300 m de desnivel e 2-2,5 h. Convén consultar o track actualizado (Wikiloc ou a Xunta de Galicia).
+• Inicio dende O Pindo: Circular longa de entre 9,5 e 16 km segundo a variante, entre 600 e 950 m de desnivel e 3,5-4,5 h. Nivel medio-alto; é imprescindible levar auga.
 • Dificultade: Media-alta en terreo pedregoso de montaña.
 
 Consellos de seguridade
@@ -1043,8 +1043,8 @@ Ascent to A Moa Peak (627 m)
 Reaching the top of A Moa rewards hikers with one of Spain's most dramatic 360-degree panoramas, overlooking the entire crescent of Carnota Beach, Cape Finisterre, and the Atlantic coastline.
 
 Trailheads and difficulty
-• From O Fieiro (Inland): Direct route of ~4.5 km round-trip with ~300 m elevation gain (2–2.5 hours).
-• From O Pindo (Coast/Port): Demanding coastal ascent with over 600 m elevation gain (~9.5 km, 4–4.5 hours).
+• From O Fieiro (Inland): Direct route of 3.5–4.5 km depending on the track, with ~300 m elevation gain and 2–2.5 hours. Check the updated track (Wikiloc or the Xunta de Galicia).
+• From O Pindo (Coast/Port): Long loop of 9.5–16 km depending on the variant, with 600–950 m elevation gain and 3.5–4.5 hours. Medium-high difficulty; carrying water is essential.
 • Difficulty: Medium-High. Rocky mountain terrain requiring sturdy trekking shoes.
 
 Safety advice
@@ -1055,8 +1055,8 @@ Ascension au sommet d'A Moa (627 m)
 La montée vers la cime d'A Moa offre une vue panoramique à 360 degrés inoubliable sur toute la plage de Carnota, le cap Finisterre et la baie de Corcubión.
 
 Points de départ et difficulté
-• Départ d'O Fieiro : L'itinéraire le plus direct (4,5 km A/R, 300 m de dénivelé, 2-2,5 h).
-• Départ d'O Pindo (Port) : Itinéraire plus exigeant (9,5 km, 600 m de dénivelé, 4-4,5 h).
+• Départ d'O Fieiro : L'itinéraire le plus direct (entre 3,5 et 4,5 km selon le tracé, 300 m de dénivelé, 2-2,5 h). Consultez le tracé actualisé (Wikiloc ou la Xunta de Galicia).
+• Départ d'O Pindo (Port) : Boucle longue de 9,5 à 16 km selon la variante, 600 à 950 m de dénivelé, 3,5-4,5 h. Niveau moyen à élevé ; il est indispensable d'emporter de l'eau.
 • Difficulté : Moyenne à élevée sur terrain rocheux de montagne.
 
 Conseils de sécurité
@@ -1067,8 +1067,8 @@ Aufstieg zum Gipfel A Moa (627 m)
 Der Aufstieg zur A Moa bietet ein atemberaubendes 360-Grad-Panorama über den gesamten Strand von Carnota, das Kap Finisterre und die Küstenlandschaft.
 
 Ausgangspunkte und Schwierigkeit
-• Ab O Fieiro: Der direkteste Weg (~4,5 km hin und zurück, 300 Hm, 2–2,5 Std.).
-• Ab O Pindo (Hafen): Anspruchsvoller Aufstieg (~9,5 km, 600 Hm, 4–4,5 Std.).
+• Ab O Fieiro: Der direkteste Weg (~3,5–4,5 km je nach Track, 300 Hm, 2–2,5 Std.). Den aktuellen Track prüfen (Wikiloc oder die Xunta de Galicia).
+• Ab O Pindo (Hafen): Lange Rundtour von 9,5–16 km je nach Variante, 600–950 Hm, 3,5–4,5 Std. Mittel bis anspruchsvoll; Wasser mitnehmen ist unverzichtbar.
 • Schwierigkeit: Mittel bis anspruchsvoll auf felsigem Berggelände.
 
 Sicherheitshinweise
@@ -1079,8 +1079,8 @@ Salita alla cima di A Moa (627 m)
 Dalla vetta si gode di una vista a 360 gradi spettacolare su tutta la spiaggia di Carnota, Capo Finisterre e la baia circostante.
 
 Punti di partenza e difficoltà
-• Da O Fieiro: Percorso più diretto (4,5 km A/R, 300 m dislivello, 2-2,5 ore).
-• Da O Pindo (Porto): Salita più impegnativa dalla costa (9,5 km, 600 m dislivello, 4-4,5 ore).
+• Da O Fieiro: Percorso più diretto (3,5–4,5 km secondo il tracciato, 300 m dislivello, 2-2,5 ore). Consultare il tracciato aggiornato (Wikiloc o la Xunta de Galicia).
+• Da O Pindo (Porto): Anello lungo di 9,5–16 km secondo la variante, 600–950 m dislivello, 3,5-4,5 ore. Impegno medio-alto; portare acqua è indispensabile.
 • Difficoltà: Medio-alta su sentiero montano roccioso.
 
 Consigli di sicurezza
@@ -1091,8 +1091,8 @@ Subida ao cume da Moa (627 m)
 A subida ao cume da Moa oferece uma das panorâmicas de 360 graus mais impressionantes de Espanha, avistando toda a Praia de Carnota e o Cabo Fisterra.
 
 Pontos de partida e dificuldade
-• A partir de O Fieiro: Rota mais direta (4,5 km ida/volta, 300 m desnível, 2-2,5 h).
-• A partir de O Pindo (Porto): Subida mais exigente (9,5 km, 600 m desnível, 4-4,5 h).
+• A partir de O Fieiro: Rota mais direta (entre 3,5 e 4,5 km consoante o track, 300 m desnível, 2-2,5 h). Consulta o track atualizado (Wikiloc ou a Xunta de Galicia).
+• A partir de O Pindo (Porto): Volta longa de 9,5 a 16 km conforme a variante, 600 a 950 m desnível, 3,5-4,5 h. Nível médio-alto; é imprescindível levar água.
 • Dificuldade: Média-alta em terreno pedregoso de montanha.
 
 Conselhos de segurança
