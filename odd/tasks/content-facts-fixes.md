@@ -273,3 +273,7 @@ Independent verifier (fresh worker, RDD off-path tier high/unassessable): **over
 - Diff hygiene: 3 allowed files only (LanguageContext.tsx, prerender.mjs, this doc); nothing staged; `.atl/*` unstaged pre-existing; 6 conventional commits, no Co-Authored-By.
 - Deviations: all 7 writer-claimed deviations confirmed against the code.
 - Cosmetic notes (accepted): (a) fr/de/it T2 guide items keep the official designation "Monumento Histórico-Artístico" untranslated (proper name, defensible); (b) this doc carried the post-T6 evidence + RDD additions unstaged until the closing docs commit.
+
+## Follow-up (parent, post-slice)
+
+Cosmetic fix authorized by the user after the old-vs-new inventory: the **fr** guide item 2 (Hórreo de Carnota) kept a Spanish fragment inside the French chain ("levantado en 1768 junto a la iglesia de Santa Comba"; de/it/pt had translated the complement). Corrected to "élevé en 1768 près de l'église Santa Comba" in `src/app/contexts/LanguageContext.tsx`, keeping the official designation "Monumento Histórico-Artístico" untranslated (proper name; verifier cosmetic note (a)). Follow-up commit (referenced by message to avoid circularity): fix(i18n): translate the Spanish fragment in the French Carnota granary guide item.

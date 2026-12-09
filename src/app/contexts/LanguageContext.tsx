@@ -1265,7 +1265,7 @@ Top 8 Highlights
 
 Les 8 incontournables à Carnota et ses environs
 1. Plage de Carnota & Boca do Río : Plus de 7 km de sable blanc et piscines naturelles à marée basse.
-2. Hórreo de Carnota : Monumento Histórico-Artístico de 34 mètres, levantado en 1768 junto a la iglesia de Santa Comba.
+2. Hórreo de Carnota : Monumento Histórico-Artístico de 34 mètres, élevé en 1768 près de l'église Santa Comba.
 3. Hórreo de Lira : 36,53 mètres de long sur 22 paires de piliers — le deuxième hórreo le plus long du monde.
 4. Lira et le port de Portocubelo : Village de pêcheurs authentique, réserve marine et calanques calmes.
 5. Mont Pindo et sommet d'A Moa (627 m) : Panorama grandiose à 360° sur l'Atlantique.
