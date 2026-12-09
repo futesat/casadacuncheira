@@ -241,12 +241,17 @@ non-trivial files: LanguageContext.tsx + prerender.mjs), long-session backstop.
 - [x] T3 — Monte Louro baliza (7 longDesc bullets faro→baliza/balise/Peilstelle/beacon; h3 highlights convertido en los 7 idiomas; extra: carnota_guide item 7 es "faro panorámico"→"baliza panorámica"; typecheck ✅ / test:i18n ✅)
 - [x] T4 — Villages: A Garita + As Furnas (las 7 listas ya tenían bullet Monte Tahúme → frase neutra "horizonte oceánico / Sierra de O Barbanza" sin duplicar; As Furnas: piscinas naturales→playa y calas en los 7 idiomas; Pedra da Rá intacta; typecheck ✅ / test:i18n ✅)
 - [x] T5 — Ézaro attribution + ramp (atribución "según la Xunta de Galicia y el Concello de Dumbría" añadida una vez en cada ezaro LONGDESC (7 idiomas); rampas 28%/Vuelta → "superan el/los 20%" en los 7 miradoiro bullets, 1,8 km conservado; 40 m intacto; typecheck ✅ / test:i18n ✅)
-- [ ] T6 — Landua address + Miñarzos wording
-- [ ] Final: typecheck + test:i18n + build green; diff review
+- [x] T6 — Landua address + Miñarzos wording (dirección "en O Fieiro (Mazaricos)" añadida en los 7 idiomas de gastronomy.landua.desc; Miñarzos: primera de su costa atlántica peninsular + cogestión en es longDesc completo, gl/en condensados; fr/de/it/pt solo nombran la reserva sin el claim completo → sin tocar; typecheck ✅ / test:i18n ✅)
+- [x] Final: typecheck + test:i18n + build green; diff review (typecheck ✅ tras T1–T6; test:i18n ✅ 302 keys × 7 idiomas tras cada task; build ✅ exit 0, 14 rutas prerenderizadas)
 
 ## Verification evidence
 
-(filled by the writer report and the parent's RDD assessments)
+- npm ci: node_modules faltaba → instalado (exit 0).
+- typecheck (`npm run typecheck`): exit 0 tras T1, T2, T3, T4, T5 y T6.
+- test:i18n (`npm run test:i18n`): "✅ All 302 translation keys have 100% parity across all 7 languages" tras cada task.
+- build (`npm run build`): exit 0; "✅ All routes successfully prerendered for static SEO hosting!" (14 rutas).
+- Commits: T1 `1ded12d` · T2 `9723334` · T3 `cdbc292` · T4 `9bb426c` · T5 `353b799` · T6 = último commit de la rama (`fix(content): add Landua address and upgrade Os Miñarzos reserve wording`; amendido con esta actualización de evidencia, por lo que su SHA final figura en `git log`, no aquí).
+- Desviaciones: O Guerreiro solo existe en es (no forzado al resto); gl carnota_guide es lista sin cifras (T2); carnota_guide item 7 es "faro panorámico"→"baliza panorámica" (extra T3, misma claim de Monte Louro); T4 → frase neutra porque las 7 listas ya tenían bullet Monte Tahúme; Miñarzos claim completo solo en es, condensado en gl/en, fr/de/it/pt solo nombran la reserva; e2e smoke no ejecutado (texto-only, cubierto por build).
 
 ## Next step
 

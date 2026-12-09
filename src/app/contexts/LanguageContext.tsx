@@ -1139,7 +1139,7 @@ Calçado de montanha adequado, água suficiente (não há fontes no topo) e evit
     es: `Lira es una de las parroquias marineras más auténticas y mejor conservadas de la Costa da Morte. Situada en el extremo sur del municipio de Carnota, al abrigo de los vientos del norte, combina arquitectura tradicional gallega, calas resguardadas de aguas cristalinas y un puerto pesquero vivo: Portocubelo.
 
 El Puerto de Portocubelo y la Reserva Marina
-El pequeño puerto de Portocubelo es el corazón marinero de Lira. Aquí faena una flota de bajura artesanal dedicada a la captura sostenible de pulpo, nécora, percebe y pescados de roca. Lira fue pionera en Galicia al impulsar la creación de la Reserva Marina de Interés Pesquero "Os Miñarzos", un modelo ejemplar de protección marina y pesca responsable.
+El pequeño puerto de Portocubelo es el corazón marinero de Lira. Aquí faena una flota de bajura artesanal dedicada a la captura sostenible de pulpo, nécora, percebe y pescados de roca. Lira fue pionera al impulsar la creación de la Reserva Marina de Interés Pesquero "Os Miñarzos", la primera de estas características de la costa atlántica peninsular y un modelo ejemplar de cogestión entre la comunidad pesquera y la conservación.
 
 Las Calas de Lira: Praia de Cons y Praia do Cancelo
 • Praia de Cons: Pequeña playa natural y agreste de arena y rocas («cons»), de carácter atlántico y baja ocupación, ideal para pasear y desconectar en un entorno virgen.
@@ -1153,7 +1153,7 @@ Lira ofrece la calma de una aldea costera genuina sin masificaciones, con tabern
     gl: `Lira é unha das parroquias mariñeiras máis auténticas e mellor conservadas da Costa da Morte. Situada no extremo sur de Carnota, combina arquitectura tradicional, calas de augas cristalinas e o porto de Portocubelo.
 
 O Porto de Portocubelo e a Reserva Mariña
-Portocubelo é o corazón mariñeiro de Lira, pioneiro na creación da Reserva Mariña de Interese Pesqueiro "Os Miñarzos" para a protección do medio mariño.
+Portocubelo é o corazón mariñeiro de Lira, pioneiro na creación da Reserva Mariña de Interese Pesqueiro "Os Miñarzos", a primeira destas características da costa atlántica peninsular e un modelo exemplar de cogestión entre a comunidade pescadora e a conservación.
 
 As Calas de Lira
 • Praia de Cons: Pequena praia natural e agreste de area e rochas («cons»), de carácter atlántico e baixa ocupación, ideal para pasear e desconectar nun entorno virxe.
@@ -1164,7 +1164,7 @@ Monumental hórreo construído entre 1779 e 1814, con 36,53 metros de lonxitude 
     en: `Lira is one of the most authentic and best-preserved fishing parishes in Costa da Morte. Located in southern Carnota, it combines traditional stone architecture, sheltered coves, and the active harbor of Portocubelo.
 
 Portocubelo Harbor & Os Miñarzos Marine Reserve
-Portocubelo is Lira's seafaring heart, pioneering sustainable fishing through the "Os Miñarzos" marine reserve.
+Portocubelo is Lira's seafaring heart, pioneering sustainable fishing through the "Os Miñarzos" marine reserve — the first of its kind on the peninsular Atlantic coast and a model of co-management between the fishing community and conservation.
 
 The Coves of Lira
 • Praia de Cons: Small, rustic Atlantic beach blending fine sand and granite rocks ('cons'), offering an unspoiled, uncrowded natural setting.
@@ -1979,13 +1979,13 @@ A Serra de O Barbanza ergue-se a quase 700 metros sobre o mar, oferecendo varand
     pt: 'Cozinha tradicional galega com mais de 35 anos de história. Famoso pelo arroz de lavagante, polvo com amêijoas e peixe fresco em Caldebarcos.'
   },
   'gastronomy.landua.desc': {
-    es: 'Referencia indiscutible de la alta cocina en la zona, galardonado con 1 Sol Repsol y recomendado en la Guía Michelin. Menú degustación de autor, íntimo y de temporada al pie del Monte Pindo.',
-    gl: 'Referencia indiscutible da alta cociña na zona, galardoado con 1 Sol Repsol e recomendado na Guía Michelin. Menú degustación de autor, íntimo e de tempada ao pé do Monte Pindo.',
-    en: 'The benchmark of haute cuisine in the area, awarded 1 Repsol Sun and recommended in the Michelin Guide. Intimate, seasonal signature tasting menu at the foot of Mount Pindo.',
-    fr: 'Référence incontournable de la haute gastronomie dans la région, récompensé d\'un Sol Repsol et recommandé au Guide Michelin. Menu dégustation d\'auteur, intime et de saison au pied du Mont Pindo.',
-    de: 'Spitzenreiter der Haute Cuisine in der Region, ausgezeichnet mit 1 Repsol-Sonne und im Guide Michelin empfohlen. Intimes, saisonales Autoren-Degustationsmenü am Fuße des Monte Pindo.',
-    it: 'Punto di riferimento dell\'alta cucina nella zona, premiato con 1 Sole Repsol e raccomandato dalla Guida Michelin. Menu degustazione d\'autore intimo e stagionale ai piedi del Monte Pindo.',
-    pt: 'Referência incontornável da alta cozinha na região, premiado com 1 Sol Repsol e recomendado no Guia Michelin. Menu de degustação de autor, íntimo e de época ao pé do Monte Pindo.'
+    es: 'Referencia indiscutible de la alta cocina en la zona, galardonado con 1 Sol Repsol y recomendado en la Guía Michelin. Menú degustación de autor, íntimo y de temporada al pie del Monte Pindo, en O Fieiro (Mazaricos).',
+    gl: 'Referencia indiscutible da alta cociña na zona, galardoado con 1 Sol Repsol e recomendado na Guía Michelin. Menú degustación de autor, íntimo e de tempada ao pé do Monte Pindo, en O Fieiro (Mazaricos).',
+    en: 'The benchmark of haute cuisine in the area, awarded 1 Repsol Sun and recommended in the Michelin Guide. Intimate, seasonal signature tasting menu at the foot of Mount Pindo, in O Fieiro (Mazaricos).',
+    fr: 'Référence incontournable de la haute gastronomie dans la région, récompensé d\'un Sol Repsol et recommandé au Guide Michelin. Menu dégustation d\'auteur, intime et de saison au pied du Mont Pindo, à O Fieiro (Mazaricos).',
+    de: 'Spitzenreiter der Haute Cuisine in der Region, ausgezeichnet mit 1 Repsol-Sonne und im Guide Michelin empfohlen. Intimes, saisonales Autoren-Degustationsmenü am Fuße des Monte Pindo, in O Fieiro (Mazaricos).',
+    it: 'Punto di riferimento dell\'alta cucina nella zona, premiato con 1 Sole Repsol e raccomandato dalla Guida Michelin. Menu degustazione d\'autore intimo e stagionale ai piedi del Monte Pindo, a O Fieiro (Mazaricos).',
+    pt: 'Referência incontornável da alta cozinha na região, premiado com 1 Sol Repsol e recomendado no Guia Michelin. Menu de degustação de autor, íntimo e de época ao pé do Monte Pindo, em O Fieiro (Mazaricos).'
   },
   'gastronomy.pedrapas.desc': {
     es: 'La esencia marinera de Portocubelo en su versión más viva. Animado refugio estival con música en directo para disfrutar de un buen vino o cerveza al caer la tarde, siempre con su clásica tapa y, en ocasiones señaladas, sardinas recién hechas. Un rincón con magia pensado para tomar algo y disfrutar de su autenticidad sin prisas.',
