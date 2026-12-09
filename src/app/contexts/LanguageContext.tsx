@@ -1399,7 +1399,7 @@ A apenas 10 minutos de carro do centro histórico de Muros, famoso pelas suas ru
   'location.ezaro.title': { es: 'Fervenza do Ézaro y Mirador', gl: 'Fervenza do Ézaro e Miradoiro', en: 'Ézaro Waterfall & Viewpoint', fr: 'Cascade d\'Ézaro et Belvédère', de: 'Ézaro-Wasserfall & Aussichtspunkt', it: 'Cascata dell\'Ézaro e Belvedere', pt: 'Cascata do Ézaro e Miradouro' },
   'location.ezaro.desc': { es: 'Única cascada de la Península Ibérica que desemboca en el océano Atlántico y su mirador panorámico', gl: 'Única fervenza da Península Ibérica que desemboca no océano Atlántico e o seu miradoiro panorámico', en: 'The only waterfall in the Iberian Peninsula cascading directly into the Atlantic Ocean, plus its panoramic viewpoint', fr: 'Seule cascade de la péninsule Ibérique se jetant directement dans l\'océan Atlantique et son belvédère', de: 'Der einzige Wasserfall der Iberischen Halbinsel, der direkt ins Meer stürzt, und sein Aussichtspunkt', it: 'L\'unica cascata della penisola iberica che si getta nell\'oceano Atlantico e il suo punto panoramico', pt: 'A única cascata da Península Ibérica que desagua no oceano Atlântico e o seu miradouro' },
   'location.ezaro.longDesc': {
-    es: `Situada en el municipio de Dumbría, a unos 20 minutos de Carnota, la Fervenza do Ézaro es un fenómeno natural único: es la única cascada de la Península Ibérica donde un río (el Xallas) se precipita en caída libre directamente al océano Atlántico.
+    es: `Situada en el municipio de Dumbría, a unos 20 minutos de Carnota, la Fervenza do Ézaro es un fenómeno natural único: es la única cascada de la Península Ibérica donde un río (el Xallas) se precipita en caída libre directamente al océano Atlántico, según la Xunta de Galicia y el Concello de Dumbría.
 
 El salto del río Xallas
 Tras encajonarse entre las moles de granito del Monte Pindo, el río Xallas salva un desnivel de más de 40 metros en forma de atronadora cascada sobre la ensenada marina de Ézaro, creando una nube constante de agua pulverizada.
@@ -1410,46 +1410,46 @@ Acceso y pasarelas
 
 Diferencia clave: Fervenza vs. Mirador do Ézaro
 • Fervenza do Ézaro: Situada a nivel del mar junto al puerto, con acceso directo y llano a la cascada.
-• Miradoiro do Ézaro: Situado en lo alto de la montaña (acceso por carretera de 1.8 km con rampas del 28% famosas en la Vuelta a España). Desde arriba se disfruta de una vista panorámica sublime de la ría, la desembocadura y el cañón granítico del Monte Pindo.`,
-    gl: `A Fervenza do Ézaro (Dumbría), a uns 20 minutos de Carnota, é a única fervenza da Península Ibérica que desemboca directamente no océano Atlántico.
+• Miradoiro do Ézaro: Situado en lo alto de la montaña, al final de una carretera de 1,8 km con rampas que superan el 20% en algunos tramos. Desde arriba se disfruta de una vista panorámica sublime de la ría, la desembocadura y el cañón granítico del Monte Pindo.`,
+    gl: `A Fervenza do Ézaro (Dumbría), a uns 20 minutos de Carnota, é a única fervenza da Península Ibérica que desemboca directamente no océano Atlántico, segundo a Xunta de Galicia e o Concello de Dumbría.
 
 O salto do río Xallas
 Unha caída de máis de 40 metros de altura que golpea as paredes graníticas do Monte Pindo antes de mesturarse coa auga salgada da ría.
 
 Diferenza clave: Fervenza vs. Miradoiro
 • Fervenza: A nivel do mar xunto ao porto, con pasarelas de madeira llanas.
-• Miradoiro: No alto da montaña (rampas do 28%), con vistas panorámicas sobre a ría e o Monte Pindo.`,
-    en: `The Ézaro Waterfall in Dumbría, about 20 minutes from Carnota, is the only waterfall in the Iberian Peninsula plunging directly into the open Atlantic Ocean.
+• Miradoiro: No alto da montaña (ao final dunha estrada de 1,8 km con rampas que superan o 20% en algúns trechos), con vistas panorámicas sobre a ría e o Monte Pindo.`,
+    en: `The Ézaro Waterfall in Dumbría, about 20 minutes from Carnota, is the only waterfall in the Iberian Peninsula plunging directly into the open Atlantic Ocean, according to the Xunta de Galicia and the Concello de Dumbría.
 
 The River Xallas Cascade
 A thunderous 40-meter cascade where freshwater crashes against the granite walls of Mount Pindo into the sea.
 
 Waterfall vs. Panoramic Viewpoint
 • The Waterfall: Located at sea level with flat wooden boardwalks accessible to all.
-• The Viewpoint (Miradoiro): High on the mountain ridge (via a steep road with 28% gradients), offering sweeping views of the coastline.`,
-    fr: `Située à environ 20 minutes de Carnota, la cascade d'Ézaro est l'unique chute d'eau de la péninsule Ibérique où un fleuve (le Xallas) se jette directement dans l'océan Atlantique.
+• The Viewpoint (Miradoiro): High on the mountain ridge, at the end of a 1.8 km road with gradients exceeding 20% on some stretches, offering sweeping views of the coastline.`,
+    fr: `Située à environ 20 minutes de Carnota, la cascade d'Ézaro est l'unique chute d'eau de la péninsule Ibérique où un fleuve (le Xallas) se jette directement dans l'océan Atlantique, selon la Xunta de Galicia et le Concello de Dumbría.
 
 La chute du fleuve Xallas
 Le fleuve franchit un dénivelé spectaculaire de plus de 40 mètres sur les parois granitiques du mont Pindo avant de plonger dans l'eau de mer.
 
 Cascade vs Belvédère d'Ézaro
 • La Cascade : Située au niveau de la mer avec une passerelle en bois accessible de 300 mètres.
-• Le Belvédère (Mirador) : Perché sur les hauteurs (célèbre rampe à 28% du Tour d'Espagne) offrant un panorama saisissant sur l'estuaire.`,
-    de: `Rund 20 Minuten von Carnota entfernt stürzt der Fluss Xallas beim Ézaro-Wasserfall über 40 Meter tief direkt in den Atlantik – ein auf der Iberischen Halbinsel einzigartiges Naturschauspiel.
+• Le Belvédère (Mirador) : Perché sur les hauteurs, au bout d'une route de 1,8 km avec des rampes dépassant 20 % par endroits, offrant un panorama saisissant sur l'estuaire.`,
+    de: `Rund 20 Minuten von Carnota entfernt stürzt der Fluss Xallas beim Ézaro-Wasserfall über 40 Meter tief direkt in den Atlantik – ein der Xunta de Galicia und dem Concello de Dumbría zufolge einzigartiges Naturschauspiel auf der Iberischen Halbinsel.
 
 Wasserfall und Aussichtspunkt
 • Der Wasserfall: Auf Meereshöhe über einen 300 Meter langen, barrierefreien Holzsteg bequem erreichbar.
-• Der Aussichtspunkt (Mirador): Hoch über der Bucht (bekannt für 28%-Steigungen der Vuelta a España) mit atemberaubendem Weitblick über den Granit-Canyon.`,
-    it: `A circa 20 minuti da Carnota, la Cascata dell'Ézaro è l'unica cascata nella penisola iberica in cui un fiume (lo Xallas) si getta direttamente nell'oceano Atlantico.
+• Der Aussichtspunkt (Mirador): Hoch über der Bucht, am Ende einer 1,8-km-Straße mit Steigungen von über 20 % auf einigen Abschnitten, mit atemberaubendem Weitblick über den Granit-Canyon.`,
+    it: `A circa 20 minuti da Carnota, la Cascata dell'Ézaro è l'unica cascata nella penisola iberica in cui un fiume (lo Xallas) si getta direttamente nell'oceano Atlantico, secondo la Xunta de Galicia e il Concello de Dumbría.
 
 Cascata vs Belvedere
 • La Cascata: A livello del mare, raggiungibile con una comoda passerella in legno di 300 metri adatta a tutti.
-• Il Belvedere (Miradoiro): Situato in quota (salita con pendenze del 28% celebre alla Vuelta) con vista mozzafiato sulla ría e sul Monte Pindo.`,
-    pt: `Situada a cerca de 20 minutos de Carnota, a Cascata do Ézaro é a única cascata da Península Ibérica onde um rio (o Xallas) desagua em queda livre diretamente no Oceano Atlântico.
+• Il Belvedere (Miradoiro): Situato in quota, in fondo a una strada di 1,8 km con pendenze che superano il 20% in alcuni tratti, con vista mozzafiato sulla ría e sul Monte Pindo.`,
+    pt: `Situada a cerca de 20 minutos de Carnota, a Cascata do Ézaro é a única cascata da Península Ibérica onde um rio (o Xallas) desagua em queda livre diretamente no Oceano Atlântico, segundo a Xunta de Galicia e o Concello de Dumbría.
 
 Cascata vs Miradouro
 • A Cascata: Ao nível do mar com um passadiço de madeira plano de 300 metros acessível a todos.
-• O Miradouro: No alto da montanha (subida épica com 28% de inclinação) com vista panorâmica deslumbrante sobre o desfiladeiro.`
+• O Miradouro: No alto da montanha, no final de uma estrada de 1,8 km com rampas que ultrapassam os 20% em alguns troços, com vista panorâmica deslumbrante sobre o desfiladeiro.`
   },
   'nature.ezaro.h1': { es: 'Cascada del Río Xallas', gl: 'Salto do Río Xallas', en: 'River Xallas Fall', fr: 'Chute du fleuve Xallas', de: 'Wasserfall Fluss Xallas', it: 'Cascata Fiume Xallas', pt: 'Queda do Rio Xallas' },
   'nature.ezaro.h2': { es: 'Pasarelas Accesibles', gl: 'Pasarelas Accesibles', en: 'Accessible Boardwalks', fr: 'Passerelles accessibles', de: 'Barrierefreie Holzstege', it: 'Passerelle accessibili', pt: 'Passadiços acessíveis' },
