@@ -16,6 +16,20 @@ test.describe('E2E Global Safety Net Crawler', () => {
       if (!queue.includes(r)) queue.push(r);
     }
 
+    // Stub the third-party AvaiBook booking widget embedded on /booking: AvaiBook's
+    // WAF answers CI/datacenter runners with 403 + X-Frame-Options: SAMEORIGIN, which
+    // the console-error check would flag as a site defect. The stub fulfills the
+    // iframe request with an empty document so the crawler still validates our own
+    // routes deterministically (booking.spec.ts only asserts iframe attachment and
+    // src, never that the widget actually loads).
+    await page.route('**://www.avaibook.com/**', (route) =>
+      route.fulfill({
+        status: 200,
+        contentType: 'text/html',
+        body: '<!doctype html><html><body></body></html>',
+      })
+    );
+
     const errors: string[] = [];
 
     while (queue.length > 0) {

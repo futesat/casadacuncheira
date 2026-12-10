@@ -20,15 +20,24 @@ test.describe('E2E Dedicated Booking Page & AvaiBook Integration', () => {
   test('floating booking button is visible on scroll and navigates to /booking', async ({ page }) => {
     await page.goto('/');
 
-    // Scroll down to trigger floating booking CTA
-    await page.evaluate(() => {
-      window.scrollTo(0, 1000);
-      window.dispatchEvent(new Event('scroll'));
-    });
-    await page.waitForTimeout(500);
-
     const floatingBtn = page.locator('button[aria-label*="Reservar"], button:has-text("Reservar")').first();
-    await expect(floatingBtn).toBeVisible();
+
+    // The component registers its scroll listener on mount and toggles visibility
+    // at scrollY > 300. A single synthetic scroll can race React hydration on slow
+    // WebKit builds, leaving the button unmounted. Re-assert the scroll position
+    // and re-fire the event until the button actually mounts.
+    await expect
+      .poll(
+        async () => {
+          await page.evaluate(() => {
+            window.scrollTo(0, 1000);
+            window.dispatchEvent(new Event('scroll'));
+          });
+          return floatingBtn.isVisible();
+        },
+        { timeout: 10000 }
+      )
+      .toBe(true);
     await floatingBtn.click();
 
     await page.waitForURL('**/booking');
