@@ -19,7 +19,8 @@ test.describe('Static Build & Artifact Integrity', () => {
       'nature/praia-carnota/index.html',
       'nature/monte-pindo/index.html',
       'sitemap.xml',
-      'robots.txt'
+      'robots.txt',
+      'version'
     ];
 
     for (const relPath of requiredFiles) {
