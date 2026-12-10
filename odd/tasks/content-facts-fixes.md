@@ -283,3 +283,14 @@ Follow-up RDD outcome + verification: assess (base `af63289`, committed-only) ->
 ## Delivery (parent, 2026-12-09)
 
 User-authorized delivery. `futesat/content-facts` (fb7ce62, 9 commits over eef814f) fast-forward merged into `develop` in the main worktree (/home/futesat/work/me/casadacuncheira). Gate green on develop: typecheck, test:i18n (302 keys, 7 languages), build (14 routes) - worktree node_modules was incomplete (tsc missing), fixed with npm ci before the gate. `main` fast-forwarded to develop twice (slice, then release). Release 1.0.0: npm version 1.0.0 (package.json + package-lock.json) -> commit 2f33209 "chore(release): 1.0.0" -> annotated tag v1.0.0. Pushed origin: develop, main, futesat/content-facts (new branch), tag v1.0.0. GitHub release v1.0.0 created with the content-accuracy summary. deploy.yml triggers the production deploy + quality gate on push to main.
+
+## E2E stabilization (follow-up 2, parent, 2026-12-10)
+
+Two E2E suite fixes unblocking the production deploy gate. The crawler had been red since its first run on main (18/11) and kept the same shape in the 2026-12-09 release run: pre-existing, not introduced by the content slice.
+
+- **Fix 1 - crawler.spec.ts**: stub the third-party AvaiBook iframe with `page.route('**://www.avaibook.com/**', ...)` fulfilling a 200 empty HTML document before the crawl loop. AvaiBook's WAF answers CI/datacenter runners with 403 + `X-Frame-Options: SAMEORIGIN`, which the console-error check flagged as a site defect ("Crawler detected 1 issue(s) across 16 pages"). The stub cuts the noise at the network layer - the bare 403 console error carries no URL, so a console allowlist could not catch it reliably - while all 7 crawler checks still validate our own routes.
+- **Fix 2 - booking.spec.ts**: the floating-button test fired a single synthetic scroll + 500 ms wait, racing the component's mount-time scroll listener on slow WebKit builds (flaky: webkit/mobile-safari initial failures, retry always passed). Replaced with `expect.poll` re-asserting the scroll position and re-firing the event until the button mounts (10 s timeout).
+
+Local verification (orca workspace, chromium only): typecheck RC 0; test:i18n 302 keys 100% parity; build 14 routes prerendered; `npx playwright test tests/e2e/crawler.spec.ts tests/e2e/booking.spec.ts --project=chromium` -> 6/6 passed (crawler 3.0 s, floating-button 2.6 s). WebKit/mobile-safari delegated to the CI gate: the local browser cache lacked the system libs `libevent-2.1-7t64` + `libavif16` (no passwordless sudo); CI installs its own browsers and dependencies.
+
+Delivery cadence: this branch replays onto `develop` (rebase over the release/docs commits `2f33209` / `fa75923`), FF-merges into develop, main synced, single push -> one workflow run -> gate green -> Pages deploy.
