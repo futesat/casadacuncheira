@@ -743,6 +743,42 @@ const translations: Translations = {
     it: 'Chiama al Telefono',
     pt: 'Ligar por Telefone'
   },
+  'reservas.lastMinute.title': {
+    es: 'Reserva de última hora',
+    gl: 'Reserva de última hora',
+    en: 'Last-minute booking',
+    fr: 'Réservation de dernière minute',
+    de: 'Kurzfristige Buchung',
+    it: 'Prenotazione dell\'ultima ora',
+    pt: 'Reserva de última hora'
+  },
+  'reservas.lastMinute.body': {
+    es: 'Las reservas a través de nuestra web deben realizarse con más de cinco días de antelación. Si deseas realizar una reserva de última hora, ponte en contacto con nosotros por WhatsApp o teléfono. Estaremos encantados de atenderte.',
+    gl: 'As reservas a través da nosa web deben realizarse con máis de cinco días de antelación. Se desexas realizar unha reserva de última hora, ponte en contacto con nós por WhatsApp ou teléfono. Estaremos encantados de atenderte.',
+    en: 'Bookings made through our website must be made more than five days in advance. If you would like to make a last-minute booking, get in touch with us via WhatsApp or phone. We will be delighted to help you.',
+    fr: 'Les réservations effectuées via notre site web doivent être réalisées plus de cinq jours à l\'avance. Si vous souhaitez effectuer une réservation de dernière minute, contactez-nous par WhatsApp ou par téléphone. Nous serons ravis de vous répondre.',
+    de: 'Reservierungen über unsere Website müssen mehr als fünf Tage im Voraus erfolgen. Wenn Sie eine kurzfristige Buchung wünschen, kontaktieren Sie uns bitte über WhatsApp oder Telefon. Wir beraten Sie gerne.',
+    it: 'Le prenotazioni effettuate tramite il nostro sito web devono essere effettuate più di cinque giorni di anticipo. Se desideri effettuare una prenotazione dell\'ultima ora, mettiti in contatto con noi tramite WhatsApp o telefono. Saremo lieti di assisterti.',
+    pt: 'As reservas através do nosso site devem ser efetuadas com mais de cinco dias de antecedência. Se precisar de fazer uma reserva de última hora, contacte-nos por WhatsApp ou telefone. Teremos todo o gosto em atendê-lo.'
+  },
+  'reservas.lastMinute.whatsappMessage': {
+    es: 'Hola! Me gustaría consultar una reserva de última hora para Casa da Cuncheira.',
+    gl: 'Hola! Me gustaría consultar unha reserva de última hora para Casa da Cuncheira.',
+    en: 'Hi! I would like to ask about a last-minute booking at Casa da Cuncheira.',
+    fr: 'Bonjour ! Je souhaiterais consulter une réservation de dernière minute pour Casa da Cuncheira.',
+    de: 'Hallo! Ich möchte gerne eine kurzfristige Buchung für Casa da Cuncheira anfragen.',
+    it: 'Ciao! Vorrei informazioni su una prenotazione dell\'ultima ora per Casa da Cuncheira.',
+    pt: 'Olá! Gostaria de consultar uma reserva de última hora para a Casa da Cuncheira.'
+  },
+  'reservas.lastMinute.dismiss': {
+    es: 'Entendido',
+    gl: 'Entendido',
+    en: 'Got it',
+    fr: 'Compris',
+    de: 'Verstanden',
+    it: 'Ho capito',
+    pt: 'Entendido'
+  },
   'testimonials.title': {
     es: 'Opiniones de nuestros huéspedes',
     gl: 'Opinións dos nosos hóspedes',

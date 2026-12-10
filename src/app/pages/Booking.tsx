@@ -20,8 +20,10 @@ import {
 import { Link } from 'react-router';
 import { useLanguage } from '../contexts/LanguageContext';
 import { SEOHead } from '../components/SEOHead';
+import { LastMinuteBookingDialog } from '../components/LastMinuteBookingDialog';
 import { STATIC_TEXTS } from '../constants/static';
 import { getDefaultBookingDates, calculateCheckoutDate } from '../utils/date';
+import { isLastMinuteCheckin } from '../utils/lastMinute';
 
 const AVAIBOOK_CHECKOUT_URL = 'https://www.avaibook.com/reservas/nueva_reserva.php';
 const BASE_ENGINE_URL = 'https://bookonline.pro';
@@ -83,6 +85,20 @@ export function Booking() {
     setCheckout(e.target.value);
     scrollToIframeBlock();
   };
+
+  // Last-minute booking notice: the dialog opens whenever the check-in changes
+  // to a date that is inside a restricted season window AND less than
+  // LAST_MINUTE_LEAD_DAYS away from today. The last evaluated value is tracked
+  // in a ref so the popup re-arms only when the check-in value actually changes
+  // (dismissing it, or unrelated re-renders, never re-triggers it).
+  const lastEvaluatedCheckinRef = useRef<string | null>(null);
+  const [isLastMinuteDialogOpen, setIsLastMinuteDialogOpen] = useState(false);
+
+  useEffect(() => {
+    if (checkin === lastEvaluatedCheckinRef.current) return;
+    lastEvaluatedCheckinRef.current = checkin;
+    setIsLastMinuteDialogOpen(isLastMinuteCheckin(checkin));
+  }, [checkin]);
 
   const handleRefreshIframe = () => {
     setIsIframeLoading(true);
@@ -495,6 +511,12 @@ export function Booking() {
           </div>
         </div>
       </section>
+
+      {/* Last-Minute Booking Notice (opens when check-in is restricted) */}
+      <LastMinuteBookingDialog
+        open={isLastMinuteDialogOpen}
+        onOpenChange={setIsLastMinuteDialogOpen}
+      />
     </div>
   );
 }
