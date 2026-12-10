@@ -17,18 +17,18 @@ export function formatDate(date: Date): string {
 /**
  * Calculates standard booking window offsets from a reference date.
  * - minCheckin: tomorrow (+1 day)
- * - checkin: +3 days from baseDate
- * - checkout: +10 days from baseDate
+ * - checkin: +5 days from baseDate
+ * - checkout: +12 days from baseDate (preserves the 7-night default stay)
  */
 export function getDefaultBookingDates(baseDate: Date = new Date()): BookingDateRange {
   const minDate = new Date(baseDate);
   minDate.setDate(baseDate.getDate() + 1);
 
   const checkinDate = new Date(baseDate);
-  checkinDate.setDate(baseDate.getDate() + 3);
+  checkinDate.setDate(baseDate.getDate() + 5);
 
   const checkoutDate = new Date(baseDate);
-  checkoutDate.setDate(baseDate.getDate() + 10);
+  checkoutDate.setDate(baseDate.getDate() + 12);
 
   return {
     checkin: formatDate(checkinDate),

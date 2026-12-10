@@ -44,7 +44,7 @@ export function Booking() {
     }
   }, []);
 
-  // Calculate default dates (+3 days for checkin, +10 days for checkout)
+  // Calculate default dates (+5 days for checkin, +12 days for checkout)
   const defaultDates = useMemo(() => getDefaultBookingDates(), []);
 
   const [checkin, setCheckin] = useState(defaultDates.checkin);
