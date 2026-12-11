@@ -27,12 +27,12 @@ async function gotoBookingToday(page: Page, today: Date): Promise<void> {
 const bookingDialog = (page: Page) => page.locator('[role="dialog"]');
 
 test.describe('Last-Minute Booking Popup on /booking', () => {
-  test('does not open on load when the default check-in lead equals the limit', async ({ page }) => {
+  test('does not open on load when the default check-in lead exceeds the limit', async ({ page }) => {
     await gotoBookingToday(page, RESTRICTED_TODAY);
 
-    // Default check-in = today + 5 days = 2026-12-15: inside the restricted
-    // season, but the lead time is not strictly < 5, so the popup stays closed.
-    await expect(page.locator('#booking-checkin')).toHaveValue('2026-12-15');
+    // Default check-in = today + 6 days = 2026-12-16: inside the restricted
+    // season, but the lead time (6) is not strictly < 5, so the popup stays closed.
+    await expect(page.locator('#booking-checkin')).toHaveValue('2026-12-16');
     await expect(bookingDialog(page)).toHaveCount(0);
   });
 
@@ -40,7 +40,7 @@ test.describe('Last-Minute Booking Popup on /booking', () => {
     await gotoBookingToday(page, RESTRICTED_TODAY);
     const checkin = page.locator('#booking-checkin');
 
-    // Lead 6: outside the window
+    // Lead 6: outside the window (also the default check-in value now)
     await checkin.fill('2026-12-16');
     await expect(bookingDialog(page)).toHaveCount(0);
 
@@ -60,8 +60,8 @@ test.describe('Last-Minute Booking Popup on /booking', () => {
   test('does not open for a last-minute date outside the restricted season', async ({ page }) => {
     await gotoBookingToday(page, SEPTEMBER_TODAY);
 
-    // Default check-in = 2026-09-16 (free season), lead 5
-    await expect(page.locator('#booking-checkin')).toHaveValue('2026-09-16');
+    // Default check-in = today + 6 = 2026-09-17: lead 6 is past the limit
+    await expect(page.locator('#booking-checkin')).toHaveValue('2026-09-17');
     await expect(bookingDialog(page)).toHaveCount(0);
 
     // Lead 1 but Sep 12 is outside the season windows: no popup

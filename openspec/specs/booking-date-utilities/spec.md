@@ -28,5 +28,5 @@ The date calculation utility MUST ensure checkout occurs after check-in by a con
 - GIVEN a reference date (or current date)
 - WHEN `getDefaultBookingDates()` is evaluated
 - THEN `minCheckin` MUST be tomorrow (`+1` day)
-- AND `checkin` MUST be `+5` days from reference
-- AND `checkout` MUST be `+12` days from reference (preserving the 7-night default stay).
+- AND `checkin` MUST be `+6` days from reference
+- AND `checkout` MUST be `+13` days from reference (preserving the 7-night default stay).

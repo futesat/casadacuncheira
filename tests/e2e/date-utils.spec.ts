@@ -16,13 +16,13 @@ test.describe('Booking Date Utilities', () => {
     expect(formatDate(singleDigit)).toBe('2026-01-05');
   });
 
-  test('getDefaultBookingDates computes +1, +5, +12 days offsets from reference date', () => {
+  test('getDefaultBookingDates computes +1, +6, +13 days offsets from reference date', () => {
     const base = new Date(2026, 8, 1); // Sept 1, 2026
     const range = getDefaultBookingDates(base);
 
     expect(range.minCheckin).toBe('2026-09-02');
-    expect(range.checkin).toBe('2026-09-06');
-    expect(range.checkout).toBe('2026-09-13');
+    expect(range.checkin).toBe('2026-09-07');
+    expect(range.checkout).toBe('2026-09-14');
   });
 
   test('calculateCheckoutDate calculates valid stay offsets across month boundaries', () => {
