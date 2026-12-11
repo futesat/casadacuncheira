@@ -63,7 +63,7 @@ export function PrivacyPolicy() {
               {/* Responsable Web y Cookies */}
               <div className="bg-slate-50 rounded-2xl p-5 border border-slate-200/80 space-y-2 text-sm">
                 <h3 className="font-bold text-slate-900 text-sm uppercase tracking-wide text-primary">Sitio Web, Analítica y Cookies</h3>
-                <p><strong>Responsable del Tratamiento:</strong> futesat (53549213S)</p>
+                <p><strong>Responsable del Tratamiento:</strong> César Caamaño (53549213S)</p>
                 <p><strong>Ámbito:</strong> Titular del dominio web, del inmueble y de la habilitación turística oficial VUT-CO-002236. Responsable del entorno digital, analítica y gestión del consentimiento de cookies.</p>
                 <p><strong>Domicilio:</strong> {STATIC_TEXTS.location}</p>
                 <p><strong>Contacto privacidad:</strong> <a href={`mailto:${STATIC_TEXTS.ownerEmail}`} className="text-primary underline hover:opacity-80">{STATIC_TEXTS.ownerEmail}</a></p>
@@ -122,7 +122,7 @@ export function PrivacyPolicy() {
               {/* Tratamiento E: Analítica */}
               <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2 text-sm">
                 <h3 className="font-bold text-slate-900 text-base">E. Analítica web, cookies y medición estadística agregada</h3>
-                <p><strong>Responsable específico del tratamiento:</strong> futesat (Titular del sitio web).</p>
+                <p><strong>Responsable específico del tratamiento:</strong> César Caamaño (Titular del sitio web).</p>
                 <p><strong>Datos tratados:</strong> Identificador seudónimo de cliente (`_ga`), dirección IP anonimizada, páginas visitadas y características técnicas de navegación.</p>
                 <p><strong>Finalidad:</strong> Medición agregada de tráfico, rendimiento técnico y optimización del sitio web mediante Google Analytics.</p>
                 <p><strong>Base jurídica:</strong> Consentimiento explícito del usuario (Art. 6.1.a RGPD y Art. 22.2 LSSI-CE), otorgado a través del banner de cookies.</p>
@@ -182,7 +182,7 @@ export function PrivacyPolicy() {
             </p>
             <ul className="list-disc pl-6 text-muted-foreground space-y-1 text-sm sm:text-base">
               <li><strong>Para consultas, reservas, facturación y estancia:</strong> <a href={`mailto:${STATIC_TEXTS.email}`} className="text-primary underline hover:opacity-80 font-medium">{STATIC_TEXTS.email}</a> (Hanno Gallinger).</li>
-              <li><strong>Para navegación web, analítica y cookies:</strong> <a href={`mailto:${STATIC_TEXTS.ownerEmail}`} className="text-primary underline hover:opacity-80 font-medium">{STATIC_TEXTS.ownerEmail}</a> (futesat).</li>
+              <li><strong>Para navegación web, analítica y cookies:</strong> <a href={`mailto:${STATIC_TEXTS.ownerEmail}`} className="text-primary underline hover:opacity-80 font-medium">{STATIC_TEXTS.ownerEmail}</a> (César Caamaño).</li>
             </ul>
           </section>
 

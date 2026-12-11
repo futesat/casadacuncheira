@@ -207,7 +207,7 @@ const routes = [
       <p>En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa de los datos identificativos y de contacto relativos a la actividad de este sitio web:</p>
       <ul>
         <li><strong>Denominación comercial:</strong> Casa da Cuncheira</li>
-        <li><strong>Titular del dominio web, inmueble y habilitación turística:</strong> futesat (53549213S) • Contacto: <a href="mailto:casadacuncheira@gmail.com">casadacuncheira@gmail.com</a></li>
+        <li><strong>Titular del dominio web, inmueble y habilitación turística:</strong> César Caamaño (53549213S) • Contacto: <a href="mailto:casadacuncheira@gmail.com">casadacuncheira@gmail.com</a></li>
         <li><strong>Gestión y Explotación de la actividad de alojamiento:</strong> Hanno Gallinger (X0792551V) • Domicilio: Lariño 318, 15292 Carnota (A Coruña) • Contacto: <a href="mailto:faroinsua@gmail.com">faroinsua@gmail.com</a></li>
         <li><strong>Registro Oficial de Viviendas de Uso Turístico (Xunta de Galicia):</strong> VUT-CO-002236</li>
         <li><strong>Ubicación de la vivienda turística:</strong> Casa Da Cuncheira - Casa Azul, Aldea Carballal, 70, 15292 Lira, Carnota, A Coruña</li>
@@ -264,7 +264,7 @@ const routes = [
       <p><strong>Contacto privacidad:</strong> <a href="mailto:faroinsua@gmail.com">faroinsua@gmail.com</a></p>
 
       <h3>Sitio Web, Analítica y Cookies</h3>
-      <p><strong>Responsable del Tratamiento:</strong> futesat (53549213S)</p>
+      <p><strong>Responsable del Tratamiento:</strong> César Caamaño (53549213S)</p>
       <p><strong>Ámbito:</strong> Titular del dominio web, del inmueble y de la habilitación turística oficial VUT-CO-002236. Responsable del entorno digital, analítica y gestión del consentimiento de cookies.</p>
       <p><strong>Domicilio:</strong> Casa Da Cuncheira - Casa Azul, Aldea Carballal, 70, 15292 Lira, Carnota, A Coruña</p>
       <p><strong>Contacto privacidad:</strong> <a href="mailto:casadacuncheira@gmail.com">casadacuncheira@gmail.com</a></p>
@@ -298,7 +298,7 @@ const routes = [
       <p><strong>Conservación:</strong> Entre 4 años (prescripción fiscal) y 6 años (libros contables y justificantes mercantiles).</p>
 
       <h3>E. Analítica web, cookies y medición estadística agregada</h3>
-      <p><strong>Responsable específico del tratamiento:</strong> futesat (Titular del sitio web).</p>
+      <p><strong>Responsable específico del tratamiento:</strong> César Caamaño (Titular del sitio web).</p>
       <p><strong>Datos tratados:</strong> Identificador seudónimo de cliente (_ga), dirección IP anonimizada, páginas visitadas y características técnicas de navegación.</p>
       <p><strong>Finalidad:</strong> Medición agregada de tráfico, rendimiento técnico y optimización del sitio web mediante Google Analytics.</p>
       <p><strong>Base jurídica:</strong> Consentimiento explícito del usuario (Art. 6.1.a RGPD y Art. 22.2 LSSI-CE), otorgado a través del banner de cookies.</p>
@@ -330,7 +330,7 @@ const routes = [
       <p>Para ejercer estos derechos, puede remitir una solicitud por escrito indicando en el asunto "Protección de Datos - Ejercicio de Derechos" al canal correspondiente:</p>
       <ul>
         <li><strong>Para consultas, reservas, facturación y estancia:</strong> <a href="mailto:faroinsua@gmail.com">faroinsua@gmail.com</a> (Hanno Gallinger).</li>
-        <li><strong>Para navegación web, analítica y cookies:</strong> <a href="mailto:casadacuncheira@gmail.com">casadacuncheira@gmail.com</a> (futesat).</li>
+        <li><strong>Para navegación web, analítica y cookies:</strong> <a href="mailto:casadacuncheira@gmail.com">casadacuncheira@gmail.com</a> (César Caamaño).</li>
       </ul>
 
       <h2>6. Reclamación ante la Autoridad de Control</h2>

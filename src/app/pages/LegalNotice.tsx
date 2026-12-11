@@ -52,7 +52,7 @@ export function LegalNotice() {
             </p>
             <div className="bg-slate-50 rounded-2xl p-6 border border-slate-200/80 space-y-3 text-sm">
               <p><strong>Denominación comercial:</strong> {STATIC_TEXTS.brand}</p>
-              <p><strong>Titular del dominio web, inmueble y habilitación turística:</strong> futesat (53549213S) • Contacto: <a href={`mailto:${STATIC_TEXTS.ownerEmail}`} className="text-primary underline hover:opacity-80">{STATIC_TEXTS.ownerEmail}</a></p>
+              <p><strong>Titular del dominio web, inmueble y habilitación turística:</strong> César Caamaño (53549213S) • Contacto: <a href={`mailto:${STATIC_TEXTS.ownerEmail}`} className="text-primary underline hover:opacity-80">{STATIC_TEXTS.ownerEmail}</a></p>
               <p><strong>Gestión y Explotación de la actividad de alojamiento:</strong> Hanno Gallinger (X0792551V) • Domicilio: {STATIC_TEXTS.managerAddress} • Contacto: <a href={`mailto:${STATIC_TEXTS.email}`} className="text-primary underline hover:opacity-80">{STATIC_TEXTS.email}</a></p>
               <p><strong>Inscripción en el Rexistro de Empresas e Actividades Turísticas (REAT):</strong> VUT-CO-009477 (Xunta de Galicia).</p>
               <p><strong>Categoría:</strong> Vivenda de Uso Turístico (VUT).</p>

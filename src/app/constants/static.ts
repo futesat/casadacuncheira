@@ -1,7 +1,7 @@
 export const STATIC_TEXTS = {
     brand: 'Casa da Cuncheira',
     license: 'VUT-CO-002236',
-    owner: 'futesat (53549213S)',
+    owner: 'César Caamaño (53549213S)',
     ownerEmail: 'casadacuncheira@gmail.com',
     manager: 'Hanno Gallinger (X0792551V)',
     managerAddress: 'Lariño 318, 15292 Carnota (A Coruña)',
