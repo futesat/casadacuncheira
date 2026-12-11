@@ -36,16 +36,26 @@ The rule MUST treat a check-in month/day as inside the restricted season when it
 
 ### Requirement: Last-Minute Popup Trigger
 
-The `/booking` page MUST open the last-minute dialog whenever the current check-in value changes to a date satisfying BOTH the lead-time and season conditions. Dismissing the dialog, or re-rendering the page with an unchanged check-in value, MUST NOT re-open it until the check-in value changes again.
+The `/booking` page MUST open the last-minute dialog whenever the current check-in value changes to a date satisfying BOTH the lead-time and season conditions. Clicking the booking action button ("Iniciar reserva") MUST ALSO open the dialog when the CURRENT check-in satisfies both conditions, regardless of whether the value changed since the last evaluation — the click is an explicit user action and always re-arms the notice, while the change-only guard keeps guarding the automatic path. Dismissing the dialog, or re-rendering the page with an unchanged check-in value, MUST NOT re-open it until the check-in value changes again or the action button is clicked again.
 
 #### Scenario: Opens on a qualifying check-in change
 - GIVEN the /booking page is loaded with a check-in outside the last-minute rule
 - WHEN the user changes the check-in input to a restricted date with lead < 5 days
 - THEN the dialog MUST be visible with localized title, body copy, and contact actions.
 
+#### Scenario: Opens on the booking action click for a qualifying check-in
+- GIVEN the /booking page shows a check-in satisfying both the lead-time and season conditions, with the dialog dismissed
+- WHEN the user clicks the booking action button ("Iniciar reserva")
+- THEN the dialog MUST become visible again even though the check-in value did not change.
+
+#### Scenario: Action click is inert for a non-qualifying check-in
+- GIVEN the /booking page shows a check-in outside the last-minute rule
+- WHEN the user clicks the booking action button
+- THEN the dialog MUST remain closed (the click only refreshes the booking engine iframe).
+
 #### Scenario: No re-show after dismissal
 - GIVEN the dialog is visible and dismissed (Escape, close button, or dismiss action)
-- WHEN the page re-renders without the check-in value changing
+- WHEN the page re-renders without the check-in value changing and without the action button being clicked
 - THEN the dialog MUST remain closed.
 
 ### Requirement: Last-Minute Contact Actions

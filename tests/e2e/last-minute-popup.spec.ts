@@ -19,12 +19,49 @@ const MAY_TODAY = new Date(2026, 4, 29, 12, 0, 0); // May 29, 2026 — free seas
 
 async function gotoBookingToday(page: Page, today: Date): Promise<void> {
   await seedCookieConsent(page, false);
+  // Stub the third-party AvaiBook booking widget (same pattern as
+  // crawler.spec.ts): its WAF answers CI/datacenter runners with 403 +
+  // X-Frame-Options: SAMEORIGIN. Several tests below click "Iniciar
+  // reserva", which remounts the iframe, so the stub keeps the refresh
+  // deterministic. Assertions target the dialog, never the iframe.
+  await page.route('**://www.avaibook.com/**', (route) =>
+    route.fulfill({
+      status: 200,
+      contentType: 'text/html',
+      body: '<!doctype html><html><body></body></html>',
+    })
+  );
   await page.clock.install({ time: today });
   await page.goto('/booking');
   await expect(page.locator('h1')).toBeVisible();
 }
 
 const bookingDialog = (page: Page) => page.locator('[role="dialog"]');
+
+/**
+ * Waits until the viewport stops moving. `scrollToIframeBlock` uses smooth
+ * scrolling and Radix restores the scroll position when a dialog unlocks,
+ * so a click dispatched while a smooth scroll is still in flight can land
+ * on stale coordinates under heavy parallel load (Firefox flake). Require a
+ * quiet window of consecutive stable frames instead of Playwright's single
+ * two-frame stability check.
+ */
+async function waitForScrollSettled(page: Page): Promise<void> {
+  await page.evaluate(
+    () =>
+      new Promise<boolean>((resolve) => {
+        let stableFrames = 0;
+        let lastY = -1;
+        const tick = () => {
+          stableFrames = window.scrollY === lastY ? stableFrames + 1 : 0;
+          lastY = window.scrollY;
+          if (stableFrames >= 10) resolve(true);
+          else requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      })
+  );
+}
 
 test.describe('Last-Minute Booking Popup on /booking', () => {
   test('does not open on load when the default check-in lead exceeds the limit', async ({ page }) => {
@@ -95,7 +132,7 @@ test.describe('Last-Minute Booking Popup on /booking', () => {
     await expect(bookingDialog(page)).toBeVisible();
   });
 
-  test('dismisses via Escape and close button, re-arms only when the date changes', async ({ page }) => {
+  test('dismisses via Escape and close button, re-arms when the date changes', async ({ page }) => {
     await gotoBookingToday(page, RESTRICTED_TODAY);
     const checkin = page.locator('#booking-checkin');
 
@@ -109,11 +146,6 @@ test.describe('Last-Minute Booking Popup on /booking', () => {
     await bookingDialog(page).press('Escape');
     await expect(bookingDialog(page)).toHaveCount(0);
 
-    // An unrelated re-render (iframe refresh with unchanged check-in) must
-    // NOT re-open the popup
-    await page.getByRole('button', { name: 'Iniciar reserva', exact: true }).click();
-    await expect(bookingDialog(page)).toHaveCount(0);
-
     // Changing to another restricted date re-arms the popup
     await checkin.fill('2026-12-14');
     await expect(bookingDialog(page)).toBeVisible();
@@ -121,6 +153,62 @@ test.describe('Last-Minute Booking Popup on /booking', () => {
     // The close button dismisses it as well
     await bookingDialog(page).getByRole('button', { name: 'Close' }).click();
     await expect(bookingDialog(page)).toHaveCount(0);
+  });
+
+  test('opens on "Iniciar reserva" click when the current check-in is last-minute', async ({ page }) => {
+    await gotoBookingToday(page, RESTRICTED_TODAY);
+    const checkin = page.locator('#booking-checkin');
+
+    // Lead 4 restricted date: the change trigger opens the dialog; dismiss
+    // it so the click below is the ONLY action that can re-open it.
+    await checkin.fill('2026-12-14');
+    await expect(bookingDialog(page)).toBeVisible();
+    await bookingDialog(page).press('Escape');
+    await expect(bookingDialog(page)).toHaveCount(0);
+
+    // The click is an explicit user action: it must open the notice even
+    // though the check-in value did not change since the last evaluation.
+    await waitForScrollSettled(page);
+    await page.getByRole('button', { name: 'Iniciar reserva', exact: true }).click();
+    await expect(bookingDialog(page)).toBeVisible();
+  });
+
+  test('does not open on "Iniciar reserva" click when the check-in is not last-minute', async ({ page }) => {
+    await gotoBookingToday(page, RESTRICTED_TODAY);
+
+    // Default check-in = today + 6 = 2026-12-16: restricted season but lead
+    // 6 is not strictly < 5, so the click only refreshes the iframe.
+    await expect(page.locator('#booking-checkin')).toHaveValue('2026-12-16');
+    await expect(bookingDialog(page)).toHaveCount(0);
+
+    await waitForScrollSettled(page);
+    await page.getByRole('button', { name: 'Iniciar reserva', exact: true }).click();
+    await expect(bookingDialog(page)).toHaveCount(0);
+  });
+
+  test('re-opens on repeated "Iniciar reserva" clicks after each dismissal', async ({ page }) => {
+    await gotoBookingToday(page, RESTRICTED_TODAY);
+    const checkin = page.locator('#booking-checkin');
+
+    await checkin.fill('2026-12-13'); // lead 3, restricted
+    await expect(bookingDialog(page)).toBeVisible();
+
+    const startButton = page.getByRole('button', { name: 'Iniciar reserva', exact: true });
+
+    // Dismiss → click → re-opens, and every later click re-arms again
+    await bookingDialog(page).press('Escape');
+    await expect(bookingDialog(page)).toHaveCount(0);
+
+    await waitForScrollSettled(page);
+    await startButton.click();
+    await expect(bookingDialog(page)).toBeVisible();
+
+    await bookingDialog(page).press('Escape');
+    await expect(bookingDialog(page)).toHaveCount(0);
+
+    await waitForScrollSettled(page);
+    await startButton.click();
+    await expect(bookingDialog(page)).toBeVisible();
   });
 
   test('offers WhatsApp and phone contacts inside the dialog', async ({ page }) => {

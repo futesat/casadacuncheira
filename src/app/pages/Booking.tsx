@@ -106,6 +106,16 @@ export function Booking() {
     scrollToIframeBlock();
   };
 
+  // "Iniciar reserva": refreshes the booking engine iframe AND, because the
+  // click is an explicit user action, re-opens the last-minute notice when
+  // the CURRENT check-in qualifies — even if the value did not change since
+  // the last evaluation. The change-only guard in the effect above stays
+  // intact; the ref is never reset here.
+  const handleStartBooking = () => {
+    handleRefreshIframe();
+    if (isLastMinuteCheckin(checkin)) setIsLastMinuteDialogOpen(true);
+  };
+
   // Construct iframe embed URL directly with AvaiBook checkout engine
   const iframeSrc = useMemo(() => {
     const queryParams = new URLSearchParams({
@@ -296,7 +306,7 @@ export function Booking() {
             <div>
               <button
                 type="button"
-                onClick={handleRefreshIframe}
+                onClick={handleStartBooking}
                 className="w-full py-3.5 px-6 bg-primary hover:bg-primary/90 text-primary-foreground font-semibold rounded-xl transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer active:scale-[0.98]"
               >
                 <RefreshCw className={`w-4 h-4 ${isIframeLoading ? 'animate-spin' : ''}`} />
