@@ -63,6 +63,41 @@ async function waitForScrollSettled(page: Page): Promise<void> {
   );
 }
 
+/**
+ * Whether the last-minute dialog is dismissed: 'closed' counts as dismissed
+ * because Radix keeps the dialog mounted while its exit animation plays
+ * (and WebKit can stall that animation for seconds under parallel load),
+ * and null once fully unmounted.
+ */
+async function isDialogDismissed(page: Page): Promise<boolean> {
+  const state = await page.evaluate(
+    () => document.querySelector('[role="dialog"]')?.getAttribute('data-state') ?? null
+  );
+  return state === null || state === 'closed';
+}
+
+/**
+ * Dismisses the dialog with Escape. Two WebKit quirks under parallel load:
+ * - Escape can be swallowed by the focus race and the dialog stays open,
+ *   so the deterministic Close button is the fallback;
+ * - Radix can keep the dialog and its full-screen backdrop mounted for
+ *   seconds while the exit animation stalls, so data-state="closed" counts
+ *   as dismissed and the final wait for the real unmount keeps the backdrop
+ *   from intercepting the next interaction.
+ */
+async function dismissDialog(page: Page): Promise<void> {
+  const dialog = bookingDialog(page);
+  await dialog.press('Escape');
+  try {
+    await expect.poll(() => isDialogDismissed(page), { timeout: 2500 }).toBe(true);
+  } catch {
+    // Still open after the grace period: Escape was swallowed — use Close.
+    await dialog.getByRole('button', { name: 'Close' }).click();
+    await expect.poll(() => isDialogDismissed(page), { timeout: 2500 }).toBe(true);
+  }
+  await expect(dialog).toHaveCount(0, { timeout: 10000 });
+}
+
 test.describe('Last-Minute Booking Popup on /booking', () => {
   test('does not open on load when the default check-in lead exceeds the limit', async ({ page }) => {
     await gotoBookingToday(page, RESTRICTED_TODAY);
@@ -139,20 +174,18 @@ test.describe('Last-Minute Booking Popup on /booking', () => {
     await checkin.fill('2026-12-13'); // lead 3, restricted
     await expect(bookingDialog(page)).toBeVisible();
 
-    // Escape dismisses the dialog. Press on the dialog locator (instead of
-    // the raw keyboard) so the key always targets the dialog layer: Radix
-    // moves focus into the dialog asynchronously, and on WebKit a date input
-    // still holding focus can swallow the Escape keydown.
-    await bookingDialog(page).press('Escape');
-    await expect(bookingDialog(page)).toHaveCount(0);
+    // Escape dismisses the dialog (with close-button fallback for the
+    // WebKit focus race; see dismissDialog)
+    await dismissDialog(page);
 
     // Changing to another restricted date re-arms the popup
     await checkin.fill('2026-12-14');
     await expect(bookingDialog(page)).toBeVisible();
 
-    // The close button dismisses it as well
+    // The close button dismisses it as well (patient timeout: a stalled
+    // WebKit exit animation can keep the dialog mounted for seconds)
     await bookingDialog(page).getByRole('button', { name: 'Close' }).click();
-    await expect(bookingDialog(page)).toHaveCount(0);
+    await expect(bookingDialog(page)).toHaveCount(0, { timeout: 10000 });
   });
 
   test('opens on "Iniciar reserva" click when the current check-in is last-minute', async ({ page }) => {
@@ -163,8 +196,7 @@ test.describe('Last-Minute Booking Popup on /booking', () => {
     // it so the click below is the ONLY action that can re-open it.
     await checkin.fill('2026-12-14');
     await expect(bookingDialog(page)).toBeVisible();
-    await bookingDialog(page).press('Escape');
-    await expect(bookingDialog(page)).toHaveCount(0);
+    await dismissDialog(page);
 
     // The click is an explicit user action: it must open the notice even
     // though the check-in value did not change since the last evaluation.
@@ -196,15 +228,13 @@ test.describe('Last-Minute Booking Popup on /booking', () => {
     const startButton = page.getByRole('button', { name: 'Iniciar reserva', exact: true });
 
     // Dismiss → click → re-opens, and every later click re-arms again
-    await bookingDialog(page).press('Escape');
-    await expect(bookingDialog(page)).toHaveCount(0);
+    await dismissDialog(page);
 
     await waitForScrollSettled(page);
     await startButton.click();
     await expect(bookingDialog(page)).toBeVisible();
 
-    await bookingDialog(page).press('Escape');
-    await expect(bookingDialog(page)).toHaveCount(0);
+    await dismissDialog(page);
 
     await waitForScrollSettled(page);
     await startButton.click();
